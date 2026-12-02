@@ -105,7 +105,7 @@
     "r": "Other",
     "i": "\"May this armor protect thee from all forms of harm\" x3",
     "m": "White Strip",
-    "e": "The effects of a <a href=\"/spells/balls\" data-ajax=\"false\">Magic Ball</a>, <a href=\"/weapons/#Projectiles\" data-ajax=\"false\">projectile</a> weapon, or melee weapon which just struck armor worn by the player are ignored, even if the object would not otherwise affect the armor. The armor loses one point of value in the location struck. This effect will not trigger if the armor has no points left in the location struck. Ancestral Armor is not expended after use and will continue to provide protection until removed with Dispel Magic or similar magic or abilities.",
+    "e": "The effects of a <a href=\"/spells/balls\" data-ajax=\"false\">Magic Ball</a>, <a href=\"/weapons/#Projectiles\" data-ajax=\"false\">projectile</a>, or melee weapon which just struck armor worn by the player are ignored, even if the object would not otherwise affect the armor. The armor loses one point of value in the location struck. This effect will not trigger if the armor has no points left in the location struck. Ancestral Armor is not expended after use and will continue to provide protection until removed with Dispel Magic or similar magic or abilities.",
     "n": "Engulfing Effects that do not strike the bearer's armor and abilities that ignore armor entirely do not trigger Ancestral Armor. <a href=\"/states/#SpecialEffects\" data-ajax=\"false\">Phasing</a> equipment interacts with armor worn by the bearer as though Ancestral Armor was not present."
   },
   "apex": {
@@ -430,7 +430,7 @@
     "s": "Sorcery",
     "r": "Other",
     "i": "\"My power grants thee confidence\"",
-    "e": "Target player may instantly Charge a single Magic or Ability.",
+    "e": "Target player may instantly Charge a single ability with a charge value by stating its name.",
     "l": "May not be used within 20' of a living enemy."
   },
   "contagion": {
@@ -582,9 +582,8 @@
     "s": "Sorcery",
     "r": "Self",
     "i": "\"I am filled with the power of magic\"",
-    "e": "Caster may use Magic Balls they are currently carrying by stating the name of the Magic Ball immediately prior to throwing the ball in place of the incantation",
-    "l": "This magic ends if the caster picks up any additional Magic Balls or begins casting any new Magical abilities.",
-    "n": "The effect is not an incantation, and so is not stopped by being <a href=\"/states/#Suppressed\" data-ajax=\"false\">Suppressed</a>, and may be used while moving, etc."
+    "e": "Caster may use Magic Balls they are currently carrying by incanting the name of the Magic Ball immediately prior to throwing the ball in place of the usual incantation. The granted incantation can be used while <a href=\"/states/#Suppressed\" data-ajax=\"false\">Suppressed</a>, while moving, and without an empty hand",
+    "l": "This magic ends if the caster picks up any additional Magic Balls or begins casting any new Magical abilities."
   },
   "empower": {
     "name": "Empower",
@@ -846,7 +845,7 @@
     "m": "White Strip",
     "e": "The effects of any weapon or arrow which just struck the bearer are ignored, instead the bearer declares \"Gift of Air\" and becomes <a href=\"/states/#Insubstantial\" data-ajax=\"false\">Insubstantial</a>. If the bearer is wearing armor it is affected as normal in addition to triggering Gift of Air. Immediately after Gift of Air activates, bearer must choose one of the following:<br>1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial<br>2. Bearer becomes Insubstantial and must return to their base as a <a href=\"/spells/definitions#forcedmovement\" data-ajax=\"false\">Forced Movement</a> effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base<br>Melee weapons with the <a href=\"/weapons/#Siege\" data-ajax=\"false\">Siege</a>, <a href=\"/states/#SpecialEffects\" data-ajax=\"false\">Armor Breaking</a>, <a href=\"/states/#SpecialEffects\" data-ajax=\"false\">Armor Destroying</a>, <a href=\"/states/#SpecialEffects\" data-ajax=\"false\">Shield Crushing</a>, or <a href=\"/states/#SpecialEffects\" data-ajax=\"false\">Shield Destroying</a> Special Effects will affect the bearer as normal and do not trigger Gift of Air",
     "l": "Bearer may not wield weapons or shields",
-    "n": "If the <a href=\"/states/#Insubstantial\" data-ajax=\"false\">Insubstantial</a> State is ended, the player is not required to continue returning to base. Bearer may end this Insubstantial State at any time by using the exit incantation for Insubstantial"
+    "n": "If the <a href=\"/states/#Insubstantial\" data-ajax=\"false\">Insubstantial</a> State is ended by any means, the bearer is not required to continue returning to base"
   },
   "giftofearth": {
     "name": "Gift of Earth",
@@ -1148,7 +1147,7 @@
     "t": "Meta-Magic",
     "s": "Neutral",
     "i": "\"Innate\"",
-    "e": "May be used to instantly Charge a single ability by stating its name"
+    "e": "May be used to instantly Charge a single ability with a charge value by stating its name"
   },
   "inquisitor": {
     "name": "Inquisitor",
@@ -1282,8 +1281,7 @@
     "r": "Self",
     "i": "\"Let the powers of healing flow through me\" x3",
     "m": "Five Yellow Strips",
-    "e": "Caster may Heal (m) a player at Touch range, by stating \"<i>I grant thee healing</i>\". and removing an enchantment strip. Enchantment is removed when the last strip is removed.",
-    "n": "The effect is not an incantation, and so is not stopped by being <a href=\"/states/#Suppressed\" data-ajax=\"false\">Suppressed</a>, and may be used while moving, etc."
+    "e": "Caster may Heal (m) a player at Touch range by incanting \"<i>I grant thee healing</i>\" and removing an enchantment strip. The granted incantation can be used while <a href=\"/states/#Suppressed\" data-ajax=\"false\">Suppressed</a>, while moving, and without an empty hand. Enchantment is removed when the last strip is removed."
   },
   "medium": {
     "name": "Medium",
@@ -1335,7 +1333,7 @@
     "s": "Sorcery",
     "r": "Self",
     "i": "\"Momentum\"",
-    "e": "May be used to instantly Charge a single ability by stating its name.",
+    "e": "Caster may instantly Charge a single ability with a charge value by stating its name.",
     "l": "<a href=\"/spells/definitions#killtrigger\" data-ajax=\"false\">Kill Trigger</a>."
   },
   "mystic": {
@@ -1727,8 +1725,8 @@
     "r": "Self",
     "i": "\"Sanctuary\"",
     "e": "Player and their carried equipment are unaffected by hostile actions originating from within 20'. Must Chant \"sanctuary\". Player may end Sanctuary at any time by ceasing to chant and declaring \"No longer in sanctuary\"",
-    "l": "Caster may not come within 20' of an unfriendly base, interact with game items not game objectives, not impede the play of other people in any manner, and must immediately move to avoid such situations. If the caster voluntarily carries or touches a weapon in any fashion (other than blocking) at any point during Sanctuary, they may only voluntarily end Sanctuary at base and must continue chanting until there",
-    "n": "The exit declaration must be audible out to 20 feet"
+    "l": "Caster may not wield weapons, come within 20' of an unfriendly base, interact with game items nor game objectives, nor impede the play of other people in any manner, and must immediately move to avoid such situations. If the caster voluntarily carries or touches a weapon in any fashion (other than blocking) at any point during Sanctuary, they may only voluntarily end Sanctuary at base and must continue chanting until there",
+    "n": "The exit declaration must be audible out to 20 feet. If a player enters Sanctuary within 20' of an unfriendly base, they must immediately move to at least 20' away from that base"
   },
   "scavenge": {
     "name": "Scavenge",
@@ -1781,7 +1779,7 @@
     "s": "Spirit",
     "r": "Self",
     "i": "\"I shall overcome\"",
-    "e": "10 seconds after casting Shake It Off the player may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the player is alive, even while the player would otherwise be prevented from casting abilities by <a href=\"/states/#Stunned\" data-ajax=\"false\">Stunned</a>, <a href=\"/states/#Suppressed\" data-ajax=\"false\">Suppressed</a>, or similar"
+    "e": "10 seconds after casting Shake It Off the caster may remove from themselves any number of States or Ongoing Effects of their choice. Shake It Off may be cast at any time the caster is alive, even while the caster would otherwise be prevented from casting abilities by States or Ongoing Effects"
   },
   "shatter": {
     "name": "Shatter",
@@ -1841,7 +1839,8 @@
     "name": "Sleight of Mind",
     "keywords": "bard enchantment sorcery",
     "classes": {
-      "Bard": "4"
+      "Bard": "4",
+      "Scout": "6"
     },
     "t": "Enchantment",
     "s": "Sorcery",
@@ -1951,7 +1950,7 @@
     "r": "Self",
     "i": "\"I sing to inspire my comrades-in-arms\"",
     "m": "No strip required",
-    "e": "Friendly players within 20' of the bearer have their Charging Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer is <a href=\"/states/#Stopped\" data-ajax=\"false\">Stopped</a>. Bearer must Chant “Song of Power” or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules",
+    "e": "Friendly players within 20' of the bearer have their Charging Incantation repetitions divided by 2, rounded down, to a minimum of 1. Bearer must Chant “Song of Power” or sing an inspiring song. Singing in place of the normal Chant is still a Chant and must follow all Chant rules",
     "l": "Players can only benefit from one instance of Song of Power at a time.  Song of Power ends if the bearer moves from their starting location"
   },
   "songofsurvival": {
@@ -1967,7 +1966,7 @@
     "m": "No strip required",
     "e": "When the bearer would otherwise die, they instead declare “Song of Survival” and become <a href=\"/states/#Insubstantial\" data-ajax=\"false\">Insubstantial</a>. The caster treats the triggering event as though it had no effect on them other than triggering Song of Survival. Song of Survival immediately ends and bearer must stop their Chant. Immediately after Song of Survival activates, bearer must choose one of the following:<br>1. Bearer becomes Insubstantial in place, but may exit Insubstantial at any time using the exit incantation for Insubstantial<br>2. Bearer becomes Insubstantial and must return to their base as a <a href=\"/spells/definitions#forcedmovement\" data-ajax=\"false\">Forced Movement</a> effect, but may not exit early. They must exit Insubstantial immediately upon reaching their base<br>Bearer must Chant “Song of Survival” or sing a song regarding their many escapes from certain doom. Singing in place of the normal Chant is still a Chant and must follow all Chant rules",
     "l": "Once Song of Survival has activated to protect the bearer it may not be cast nor activated again on the same life",
-    "n": "Bearer may end the <a href=\"/states/#Insubstantial\" data-ajax=\"false\">Insubstantial</a> state caused by Song of Survival at any time with the standard Incantation. If the Insubstantial State is ended by any means before reaching the base, the rest of the effect is ended as well"
+    "n": "Bearer may end the <a href=\"/states/#Insubstantial\" data-ajax=\"false\">Insubstantial</a> state caused by Song of Survival at any time with the standard Incantation. If the Insubstantial State is ended by any means, the bearer is not required to continue returning to base"
   },
   "songofvisit": {
     "name": "Song of Visit",
@@ -2019,9 +2018,9 @@
     "s": "Death",
     "r": "Touch",
     "i": "\"Steal Life\"",
-    "e": "Target dead player is <a href=\"/states/#Cursed\" data-ajax=\"false\">Cursed</a>. Caster may heal a Wound or instantly Charge an ability",
+    "e": "Target dead player becomes <a href=\"/states/#Cursed\" data-ajax=\"false\">Cursed</a>. Caster may heal a Wound or instantly Charge an ability with a charge value",
     "l": "Does not work on <a href=\"/states/#Cursed\" data-ajax=\"false\">Cursed</a> players",
-    "n": "Caster will always benefit if successfully cast on a valid target, regardless of the caster's Traits, States, Immunities, Ongoing Effects, or Enchantments. In order to charge an ability, the name of the ability being charged must still be stated immediately after the incantation."
+    "n": "The caster will always benefit if the target becomes Cursed by this ability. In order to charge an ability, the name of the ability being charged must still be stated immediately after the incantation."
   },
   "stoneform": {
     "name": "Stoneform",
