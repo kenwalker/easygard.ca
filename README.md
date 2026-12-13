@@ -30,8 +30,9 @@ BUNDLE_GEMFILE=Gemfile.local bundle exec rackup -p 4568 -o 127.0.0.1
 ```
 
 Then open http://127.0.0.1:4568/ . Port 4567 is taken by Docker Desktop on
-this Mac, hence 4568. Deploying is unchanged: `git push heroku-20 master`
-(see `stuff.txt`).
+this Mac, hence 4568. Deploying is a push to GitHub: Heroku builds `master`
+from there automatically (see `stuff.txt`); check https://www.easygard.ca/
+afterwards.
 
 The monster book (`/monsters/`) comes from `monsters.json`, and the
 rulebook's Magic Items chapter (`/magicitems/`) from `magic-items.json`, both

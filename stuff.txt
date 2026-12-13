@@ -4,5 +4,8 @@ rackup -p 4567 -o 0.0.0.0
 Add the remote after a fresh clone
 heroku git:remote -a shielded-castle-5255
 
-git push heroku-20 master
+git push heroku-20 master   # no longer needed: Heroku deploys master from GitHub (verified 2026-12-13)
+
+Deploy = git push origin master; then check https://www.easygard.ca/
+(the bare easygard.ca has no A record; www is the live host).
 
