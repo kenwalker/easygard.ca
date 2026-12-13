@@ -1,0 +1,28 @@
+<% @loaded = 'false' %>
+<div data-role="page" class="jqm-demos jqm-home" id="monsters-list">
+
+<%= erb :'sections/updated' %>
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+<% @loaded = 'true' %>
+
+	<div role="main" class="ui-content">
+            <% tiers = @tier ? @book.tiers.select { |t| t['tier'] == @tier } : @book.tiers %>
+            <% if @tier && @book.book['tierIntros'][@tier.to_s] %>
+            <div class="jqm-block-content">
+                <h3><%= @book.tierName(@tier) %></h3>
+                <p><%= @book.book['tierIntros'][@tier.to_s] %></p>
+            </div>
+            <% end %>
+            <ul data-role="listview" data-filter="true" data-filter-placeholder="Search monsters" data-inset="true" data-icon="false">
+            <% tiers.each do |t| %>
+               <li data-role="list-divider"><%= t['name'] %></li>
+               <% @book.byTier(t['tier']).each do |m| %>
+               <li data-filtertext="<%= m['name'] %> <%= m['description'] %>"><a href="/monsters/<%= m['key'] %>" data-ajax="false"><%= m['name'] %></a></li>
+               <% end %>
+            <% end %>
+            </ul>
+	</div><!-- /content -->
+
+</div><!-- /page -->

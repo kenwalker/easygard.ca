@@ -3,9 +3,11 @@ require 'json'
 
 require_relative 'spells'
 require_relative 'battlegames'
+require_relative 'monsters'
 
 spells = Spells.new()
 battlegames = Battlegames.new()
+monsters = Monsters.new()
 
 helpers do
 	def cache_version
@@ -180,6 +182,45 @@ end
 get '/enchantments/red' do
 	@allSpells = spells.allSpells()
 	erb :"enchantments-red"
+end
+
+get '/monsters/' do
+	@book = monsters
+	erb :monsters
+end
+
+get '/monsters/all' do
+	@book = monsters
+	@tier = nil
+	erb :"monsters-list"
+end
+
+get '/monsters/tier/:tier' do
+	@book = monsters
+	@tier = params[:tier].to_i
+	erb :"monsters-list"
+end
+
+get '/monsters/abilities' do
+	@book = monsters
+	erb :"monster-abilities"
+end
+
+get '/monsters/templates' do
+	@book = monsters
+	erb :"monster-templates"
+end
+
+get '/monsters/book' do
+	@book = monsters
+	erb :"monster-book"
+end
+
+get '/monsters/:key' do
+	@book = monsters
+	@monster = monsters.monster(params[:key])
+	halt 404, "No such monster" if @monster.nil?
+	erb :monster
 end
 
 get '/classes/' do 

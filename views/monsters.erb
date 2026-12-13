@@ -1,0 +1,31 @@
+<% @loaded = 'false' %>
+<div data-role="page" class="jqm-demos jqm-home" id="monsters">
+
+<%= erb :'sections/updated' %>
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+<% @loaded = 'true' %>
+
+	<div role="main" class="ui-content">
+            <div class="jqm-block-content">
+                <h3>Dor Un Avathar <%= @book.version %></h3>
+                <p>The Amtgard monster book: monster cards by tier, the monster-only abilities, templates for standard classes, and the book's chapters.</p>
+            </div>
+            <ul data-role="listview" data-inset="true" data-icon="false">
+               <li data-role="list-divider">Monster Cards</li>
+               <li><a href="/monsters/all" data-ajax="false">All Monsters (<%= @book.monsters.length %>)</a></li>
+               <% @book.tiers.each do |t| %>
+               <li><a href="/monsters/tier/<%= t['tier'] %>" data-ajax="false"><%= t['name'] %><% if t['minLevel'] && t['minLevel'] != '—' %> <span class="ui-li-count">level <%= t['minLevel'] %></span><% end %></a></li>
+               <% end %>
+               <li data-role="list-divider">Reference</li>
+               <li><a href="/monsters/abilities" data-ajax="false">Monster Abilities (<%= @book.abilities.length %>)</a></li>
+               <li><a href="/monsters/templates" data-ajax="false">Monster Templates</a></li>
+               <li data-role="list-divider">Book Chapters</li>
+               <% @book.chapters.each do |name, entries| %>
+               <li><a href="/monsters/book#<%= name.downcase.gsub(/[^a-z0-9]/, '') %>" data-ajax="false"><%= name %></a></li>
+               <% end %>
+            </ul>
+	</div><!-- /content -->
+
+</div><!-- /page -->

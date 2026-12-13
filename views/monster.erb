@@ -1,0 +1,56 @@
+<% @loaded = 'false' %>
+<% m = @monster %>
+<div data-role="page" class="jqm-demos jqm-home" id="<%= m['key'] %>" data-url="<%= m['key'] %>">
+
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+<% @loaded = 'true' %>
+
+         <div role="main" class="ui-content">
+            <h3 class="ui-bar ui-bar-a ui-corner-all"><%= m['name'] %></h3>
+            <div class="ui-body ui-body-a ui-corner-all">
+               <p><b><%= @book.tierName(m['tier']) %></b> &middot; Dor Un Avathar <%= @book.version %></p>
+               <p><%= m['description'] %></p>
+            </div>
+            <% m['cards'].each do |card| %>
+            <h3 class="ui-bar ui-bar-a ui-corner-all"><%= card['name'] %></h3>
+            <div class="ui-body ui-body-a ui-corner-all">
+               <p>
+                  <% if card['garb'] %><b>Garb:</b> <%= card['garb'] %><br><% end %>
+                  <% if card['armor'] %><b>Armor:</b> <%= card['armor'] %><br><% end %>
+                  <% if card['shields'] %><b>Shields:</b> <%= card['shields'] %><br><% end %>
+                  <% if card['weapons'] %><b>Weapons:</b> <%= card['weapons'] %><br><% end %>
+               </p>
+               <p><b>Abilities:</b></p>
+               <ul data-role="listview" data-inset="true" data-icon="false">
+               <% card['abilities'].each do |row| %>
+                  <% if row['kind'] == 'pick' %>
+                  <li data-role="list-divider"><%= row['text'] %></li>
+                  <% elsif row['href'] %>
+                  <li><a href="<%= row['href'] %>" data-ajax="false"><%= row['text'] %></a></li>
+                  <% else %>
+                  <li><% if row['name'] %><b><%= row['name'] %>:</b> <% end %><%= row['text'] %></li>
+                  <% end %>
+               <% end %>
+               </ul>
+               <% if card['subtypes'] %>
+               <p>
+               <% card['subtypes'].each do |s| %>
+                  <b><%= s['name'] %>:</b> <%= s['text'] %><br>
+               <% end %>
+               </p>
+               <% end %>
+               <% if card['note'] %><p><b>Note:</b> <%= card['note'] %></p><% end %>
+               <% if card['homebrewNote'] %><p><b>Homebrew Note:</b> <%= card['homebrewNote'] %></p><% end %>
+            </div>
+            <% end %>
+            <% (m['extras'] || []).each do |x| %>
+            <h3 class="ui-bar ui-bar-a ui-corner-all"><%= x['title'] %></h3>
+            <div class="ui-body ui-body-a ui-corner-all"><p><%= x['text'] %></p></div>
+            <% end %>
+            <p><a href="/monsters/tier/<%= m['tier'] %>" data-ajax="false" class="ui-btn ui-corner-all ui-shadow ui-icon-carat-l ui-btn-icon-left">Back to <%= @book.tierName(m['tier']) %></a></p>
+         </div>
+         <!-- /content -->
+
+</div><!-- /page -->

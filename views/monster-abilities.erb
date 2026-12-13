@@ -1,0 +1,47 @@
+<% @loaded = 'false' %>
+<div data-role="page" class="jqm-demos jqm-home" id="monster-abilities">
+
+<%= erb :'sections/updated' %>
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+<% @loaded = 'true' %>
+
+	<div role="main" class="ui-content">
+            <ul data-role="listview" data-inset="true" data-icon="false">
+               <li data-role="list-divider">Monster Abilities (Dor Un Avathar <%= @book.version %>)</li>
+               <% @book.abilities.each do |key, a| %>
+               <li><a href="#<%= key %>"><%= a['name'] %></a></li>
+               <% end %>
+            </ul>
+	</div><!-- /content -->
+
+</div><!-- /page -->
+
+<% @book.abilities.each do |key, a| %>
+<div data-role="page" class="jqm-demos jqm-home" id="<%= key %>" data-url="<%= key %>">
+
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+
+         <div role="main" class="ui-content">
+            <h3 class="ui-bar ui-bar-a ui-corner-all"><%= a['name'] %></h3>
+            <div class="ui-body ui-body-a ui-corner-all">
+               <h3>Dor Un Avathar <%= @book.version %></h3>
+               <p>
+                  <% if a['t'] %><b>Type:</b> <%= a['t'] %><br><% end %>
+                  <% if a['s'] %><b>School:</b> <%= a['s'] %><br><% end %>
+                  <% if a['r'] %><b>Range:</b> <%= a['r'] %><br><% end %>
+                  <% if a['i'] %><b>Incant:</b> <%= a['i'] %><br><% end %>
+                  <% if a['m'] %><b>Materials:</b> <%= a['m'] %><br><% end %>
+                  <% if a['e'] %><b>Effect:</b> <%= a['e'] %><br><% end %>
+                  <% if a['l'] %><b>Limitations:</b> <%= a['l'] %><br><% end %>
+                  <% if a['n'] %><b>Notes:</b> <%= a['n'] %><br><% end %>
+               </p>
+            </div>
+         </div>
+         <!-- /content -->
+
+</div><!-- /page -->
+<% end %>

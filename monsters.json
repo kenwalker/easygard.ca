@@ -1,0 +1,3088 @@
+{
+ "version": "XI 1.0",
+ "tiers": [
+  {
+   "tier": 1,
+   "name": "Standard Monsters (Tier 1)",
+   "minLevel": "1+"
+  },
+  {
+   "tier": 2,
+   "name": "Advanced Monsters (Tier 2)",
+   "minLevel": "4+"
+  },
+  {
+   "tier": 3,
+   "name": "Scenario Monsters (Tier 3)",
+   "minLevel": "6+"
+  },
+  {
+   "tier": 4,
+   "name": "Legendary Monsters (Tier 4)",
+   "minLevel": "—"
+  }
+ ],
+ "tierIntros": {
+  "1": "Standard monsters are meant to provide a consistent option for players who want to play Monster in regular battlegames. They adhere closely to the existing framework of abilities and mechanics in the Rules of Play, and are designed to fit into standard battlegames with no adjustment necessary by the game runner. Each is designed to be easy to understand by those unfamiliar with the vast array of possible Monster abilities, and tend to be weaker than the standard classes, though not all are equally powerful.<br><br>Standard monsters are suggested to be allowed in typical Full-Class Battlegames.<br><br>Homebrew Monsters may not be designated as a Standard Monster. Any alteration to a Standard Monster results in an Advanced Monster.",
+  "2": "These are monsters that can be used in regular battlegames, but only with the express permission of the game runner. They may incorporate unusual mechanics or abilities not described in the Rules of Play. Advanced Monsters are designed to be approximately balanced for standard Battlegame play, but the power of each will vary.",
+  "3": "When a quest or special scenario is organized, the scenario organizer will often have a need for very powerful, thematic, or unusual monsters. These are referred to as Scenario Monsters. These monsters may be much more powerful than a standard player class, or use many Monster Abilities. Scenario designers may modify or create monsters as necessary, and should not feel limited by anything but their own imagination and game requirements.",
+  "4": "These are monsters that are so powerful that they warp the scenario around themselves. They may require multiple players to play, have extremely powerful abilities, or even be impossible to defeat without first accomplishing some task. Each example of a Legendary Monster in this book is paired with a sample scenario, though you need not provide one for your own homebrewed Legendary Monsters."
+ },
+ "monsters": [
+  {
+   "key": "beastfolk",
+   "name": "Beastfolk",
+   "tier": 1,
+   "description": "While Beastfolk are commonly referred to collectively, they represent a wide variety of humanoids. No matter their origin, they share keen senses and a knack for survival.",
+   "cards": [
+    {
+     "name": "Beastfolk",
+     "garb": "Furry ears and tail",
+     "armor": "2pt (Worn)",
+     "shields": "Medium",
+     "weapons": "Dagger, Short, Long, Bow",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Tracking 1/Life Charge x3 (ex) (Ambulant)",
+       "href": "/spells/t#tracking"
+      },
+      {
+       "kind": "grant",
+       "text": "Blink 2/Life Charge x10 (ex) (Ambulant)",
+       "href": "/spells/b#blink"
+      },
+      {
+       "kind": "grant",
+       "text": "Song of Survival Unlimited (ex)",
+       "href": "/spells/s#songofsurvival"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "corrosionbeast",
+   "name": "Corrosion Beast",
+   "tier": 1,
+   "description": "Ever hungry for the taste of metal, Corrosion Beasts will follow those who have it to the ends of the earth if need be, retreating only if severely beaten.",
+   "cards": [
+    {
+     "name": "Corrosion Beast",
+     "garb": "Rust-colored garb and metallic fabrics",
+     "armor": "1pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "grant",
+       "text": "Corrosive Mist (Self) 1/Life (i) (m)",
+       "href": "/spells/c#corrosivemist"
+      },
+      {
+       "kind": "grant",
+       "text": "Force Bolt 2 Balls/Unlimited (m)",
+       "href": "/spells/f#forcebolt"
+      },
+      {
+       "kind": "grant",
+       "text": "Shatter Weapon 2/Life Charge x3 (m)",
+       "href": "/spells/s#shatterweapon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "enthralledone",
+   "name": "Enthralled One",
+   "tier": 1,
+   "description": "Whether infected by an astral parasite or willingly given over to eldritch influence, these strange beings possess an affinity for dark powers from the void.",
+   "cards": [
+    {
+     "name": "Enthralled One",
+     "garb": "Prominently featured tentacle(s)",
+     "armor": "3pt (Worn)",
+     "shields": "Small",
+     "weapons": "Dagger, Short, Hinged, Magic Staff",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Dimensional Rift 2/Life Charge x5 (m)",
+       "href": "/spells/d#dimensionalrift"
+      },
+      {
+       "kind": "grant",
+       "text": "Shadow Step 1/Life Charge x3 (ex)",
+       "href": "/spells/s#shadowstep"
+      },
+      {
+       "kind": "grant",
+       "text": "Phase Bolt 1 Ball/Unlimited (m)",
+       "href": "/spells/p#phasebolt"
+      },
+      {
+       "kind": "grant",
+       "text": "Suppression Bolt 2 Ball/Unlimited (m)",
+       "href": "/spells/s#suppressionbolt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fairy",
+   "name": "Fairy",
+   "tier": 1,
+   "description": "Fairies are woodland spirits who live in the deepest sylvan forests. Fairies are generally fun-loving pranksters, and their natural abilities make them excellent spies.",
+   "cards": [
+    {
+     "name": "Fairy",
+     "garb": "Fairy wings and bright garb",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger, Light Thrown (4)",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Ambulant 2/Life Charge x3",
+       "href": "/spells/a#ambulant"
+      },
+      {
+       "kind": "grant",
+       "text": "Circle of Protection 1/Life (m)",
+       "href": "/spells/c#circleofprotection"
+      },
+      {
+       "kind": "grant",
+       "text": "Heal 2/Life Charge x3 (m)",
+       "href": "/spells/h#heal"
+      },
+      {
+       "kind": "grant",
+       "text": "Release 2/Life Charge x3 (m)",
+       "href": "/spells/r#release"
+      },
+      {
+       "kind": "grant",
+       "text": "Song of Power (Self) Unlimited (m)",
+       "href": "/spells/s#songofpower"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "goblin",
+   "name": "Goblin",
+   "tier": 1,
+   "description": "Goblins are small, primitive descendants of Orcs. As their most famous trait is physical frailty, they tend to move in groups for protection. Some goblins manage to scrounge together the rough makings of armor. However, jealousy often makes them less popular amongst their kin, making them less likely to come to their aid.",
+   "cards": [
+    {
+     "name": "Goblin",
+     "garb": "Green pointy ears",
+     "armor": "None",
+     "shields": "Small",
+     "weapons": "Short (1), Bow",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Fragile (T)"
+      },
+      {
+       "kind": "grant",
+       "text": "Sheer Numbers 1/Life (ex)",
+       "href": "/monsters/abilities#sheernumbers"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick one:"
+      },
+      {
+       "kind": "option",
+       "text": "Armor becomes 1pt",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Sheer Numbers becomes 2/Life (ex)",
+       "indented": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "skeleton",
+   "name": "Skeleton",
+   "tier": 1,
+   "description": "Skeletons are the animated bones of a corpse. They are mindless and follow the directions of their creators without fear or question.",
+   "cards": [
+    {
+     "name": "Skeleton",
+     "garb": "Skull mask, face paint, or helm, skeletal themes",
+     "armor": "4pt (Worn)",
+     "shields": "Large",
+     "weapons": "All Melee, Javelins",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "True Grit 3/Life (ex)",
+       "href": "/spells/t#truegrit"
+      },
+      {
+       "kind": "grant",
+       "text": "Protection from Projectiles (Self) 1/Life (i) (m)",
+       "href": "/spells/p#protectionfromprojectiles"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "unicorn",
+   "name": "Unicorn",
+   "tier": 1,
+   "description": "A Unicorn resembles a great white horse with a golden horn springing from its head. They are kindhearted and will help those in need. They often shy away from violence.",
+   "cards": [
+    {
+     "name": "Unicorn",
+     "garb": "White cloak or garb, unicorn horn",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Long (1)",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Martyr 2/Life Charge x3 (ex)",
+       "href": "/spells/m#martyr"
+      },
+      {
+       "kind": "grant",
+       "text": "Mass Healing (Self) 1/Life (i) (m)",
+       "href": "/spells/m#masshealing"
+      },
+      {
+       "kind": "grant",
+       "text": "Resurrect 1/Life Charge x5 (m)",
+       "href": "/spells/r#resurrect"
+      },
+      {
+       "kind": "grant",
+       "text": "Sever Spirit 1/Life Charge x5 (m)",
+       "href": "/spells/s#severspirit"
+      },
+      {
+       "kind": "grant",
+       "text": "Blessed Aura (Others) 2/Life (ex)",
+       "href": "/spells/b#blessedaura"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wyvern",
+   "name": "Wyvern",
+   "tier": 1,
+   "description": "Smaller and less cunning cousins to the true dragons, these beasts are always hungry, ill-tempered and dangerous. Their stony hides prohibit them from taking to the skies.",
+   "cards": [
+    {
+     "name": "Wyvern",
+     "garb": "Draconic scales",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Long (1), Heavy Thrown",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Stoneskin (Self) 1/Life (i) (ex)",
+       "href": "/spells/s#stoneskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Brutal Strike 1/Life Charge x3 (ex) (Ambulant)",
+       "href": "/spells/b#brutalstrike"
+      },
+      {
+       "kind": "grant",
+       "text": "Momentum Unlimited (ex) (Ambulant)",
+       "href": "/spells/m#momentum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "automaton",
+   "name": "Automaton",
+   "tier": 2,
+   "description": "Automatons are humanoid metal constructs permanently animated by powerful rituals. Scholars are unsure whether they are truly sentient, or if their cunning is simply a testament to the skill of their creator.",
+   "cards": [
+    {
+     "name": "Automaton",
+     "garb": "Metallic garb and/or armor to give the appearance of a metal body.",
+     "armor": "4pt (Worn)",
+     "shields": "Medium",
+     "weapons": "Dagger, Short, Hinged, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Golem (Self) 1/Life Charge x10 (i) (ex)",
+       "href": "/spells/g#golem"
+      },
+      {
+       "kind": "grant",
+       "text": "Lightning Bolt 2 Balls/Life Charge x10 (m)",
+       "href": "/spells/l#lightningbolt"
+      },
+      {
+       "kind": "grant",
+       "text": "Shake It Off 1/Life (ex)",
+       "href": "/spells/s#shakeitoff"
+      },
+      {
+       "kind": "grant",
+       "text": "Mend 2/Life Charge x10 (ex)",
+       "href": "/spells/m#mend"
+      },
+      {
+       "kind": "grant",
+       "text": "Momentum Unlimited (ex) (Ambulant)",
+       "href": "/spells/m#momentum"
+      }
+     ],
+     "note": "Automaton does not gain the benefit of an Alternate Base or respawn point from their inherent <a href=\"/spells/g#golem\" data-ajax=\"false\">Golem</a> enchantment and is not prohibited from using Alternate Bases by the same. The Cursed state from an Automaton’s <a href=\"/spells/g#golem\" data-ajax=\"false\">Golem</a> enchantment does not interfere with their use of <a href=\"/spells/s#shakeitoff\" data-ajax=\"false\">Shake It Off</a>.",
+     "homebrewNote": "In a Scenario, you might have Automatons who have excellent costumes that don't meet the requirements of armor. Consider granting them an appropriate amount of Magic Armor instead for the scenario."
+    }
+   ]
+  },
+  {
+   "key": "beast",
+   "name": "Beast",
+   "tier": 2,
+   "description": "The realms of Amtgard contain a great many wild beasts. These creatures at times pose a grave danger to those who trespass upon their territory, or those they see as their next meal.",
+   "cards": [
+    {
+     "name": "Beast",
+     "garb": "A furry tabard and appropriate beastly ears.",
+     "armor": "1pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Short",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Natural Armor (T)",
+       "href": "/monsters/abilities#naturalarmor"
+      },
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "grant",
+       "text": "Inherent Weapons (T)",
+       "href": "/monsters/abilities#inherentweapons"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick one:"
+      },
+      {
+       "kind": "option",
+       "text": "Armor becomes 2pt, Thick Skin (T)",
+       "name": "Bear",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Rage 2/Life (ex) (Ambulant)",
+       "name": "Boar",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Replace Strong (T) with Nimble (T), gain Shadow Step 2/Life (ex)",
+       "name": "Big Cat",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Tracking 2/Life (ex) (Ambulant)",
+       "name": "Wolf",
+       "indented": true
+      }
+     ],
+     "homebrewNote": "If your scenario requires beasts not listed here, consider using the closest option thematically to what you’re looking for, or using these as a springboard for further modifications. For example, a Rhino might be a Bear with more armor points, and a Dire Wolf might be a Wolf with access to larger weapons."
+    }
+   ]
+  },
+  {
+   "key": "dwarfbattlesmith",
+   "name": "Dwarf Battlesmith",
+   "tier": 2,
+   "description": "Short and powerfully built, Dwarves have a reputation that defies their small size. They possess a grim determination and an amazing constitution against threats both magical and mundane.",
+   "cards": [
+    {
+     "name": "Dwarf Battlesmith",
+     "garb": "A blocky looking helmet and/or beard (real or fake). Preferred: a mace, axe, or hammer.",
+     "armor": "4pt (Worn)",
+     "shields": "Large",
+     "weapons": "Dagger, Short, Long, Heavy Thrown",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Greater Harden (T)",
+       "href": "/spells/g#greaterharden"
+      },
+      {
+       "kind": "grant",
+       "text": "Mend 2/Life Charge x3 (ex)",
+       "href": "/spells/m#mend"
+      },
+      {
+       "kind": "grant",
+       "text": "Harden (Other) 1/Refresh Charge x10 (m)",
+       "href": "/spells/h#harden"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick one each life:"
+      },
+      {
+       "kind": "grant",
+       "text": "Harden Armor (Self) 1/Life (i) (ex)",
+       "href": "/spells/h#hardenarmor",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Imbue (Self) 1/Life (i) (m)",
+       "href": "/spells/i#imbue",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Toxic Blades (Self) 1/Life (i) (m)",
+       "href": "/spells/t#toxicblades",
+       "indented": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "elementalair",
+   "name": "Elemental, Air",
+   "tier": 2,
+   "description": "These are creatures brought forth from the Plane of Air. They appear as either a whirlwind or a transparent humanoid in light, airy clothing.",
+   "cards": [
+    {
+     "name": "Elemental, Air",
+     "garb": "A prominent yellow crystal",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "None",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Gift of Air (Self) 1/Life Charge x10 (i) (ex)",
+       "href": "/spells/g#giftofair"
+      },
+      {
+       "kind": "grant",
+       "text": "Lightning Bolt 3 Balls/Unlimited (m)",
+       "href": "/spells/l#lightningbolt"
+      },
+      {
+       "kind": "grant",
+       "text": "Shove 2/Life (m)",
+       "href": "/spells/s#shove"
+      },
+      {
+       "kind": "grant",
+       "text": "Throw 1/Refresh Charge x3 (m)",
+       "href": "/spells/t#throw"
+      }
+     ],
+     "subtypes": [
+      {
+       "name": "Greater Air Elemental",
+       "text": "For a more dangerous (Tier 3) foe, double the uses of each verbal and add Flying (T)."
+      },
+      {
+       "name": "Primal Air Elemental",
+       "text": "For a very powerful (Tier 4) enemy, also add Call Lightning 1/Refresh Charge x10 (m)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "elementalearth",
+   "name": "Elemental, Earth",
+   "tier": 2,
+   "description": "These are massive beings of solid, animated dirt and stone that are brought forth from the Plane of Earth.",
+   "cards": [
+    {
+     "name": "Elemental, Earth",
+     "garb": "A prominent green crystal",
+     "armor": "3pt (Magic)",
+     "shields": "Large",
+     "weapons": "All Melee, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "grant",
+       "text": "Thick Skin (T)",
+       "href": "/monsters/abilities#thickskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Slow (T)",
+       "href": "/monsters/abilities#slow"
+      },
+      {
+       "kind": "grant",
+       "text": "Harden (Self) 1/Life (i) (ex)",
+       "href": "/spells/h#harden"
+      },
+      {
+       "kind": "grant",
+       "text": "Stoneform 2/Life Charge x5 (ex)",
+       "href": "/spells/s#stoneform"
+      }
+     ],
+     "subtypes": [
+      {
+       "name": "Greater Earth Elemental",
+       "text": "For a more dangerous (Tier 3) foe, remove the Slow Trait and make Stoneform 4/Life Charge x3."
+      },
+      {
+       "name": "Primal Earth Elemental",
+       "text": "For a very powerful (Tier 4) enemy, also add Entangle 2 Balls/Unlimited (m) and gain Inherent Weapons (T)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "elementalfire",
+   "name": "Elemental, Fire",
+   "tier": 2,
+   "description": "These Elementals are brought forth from the Plane of Fire. They appear as majestic humanoids carrying weapons made of pure, living flame.",
+   "cards": [
+    {
+     "name": "Elemental, Fire",
+     "garb": "A prominent red crystal",
+     "armor": "None",
+     "shields": "Small",
+     "weapons": "Dagger, Short, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Fireball 2 Ball/Unlimited (m)",
+       "href": "/spells/f#fireball"
+      },
+      {
+       "kind": "grant",
+       "text": "Adrenaline Unlimited (ex) (Ambulant)",
+       "href": "/spells/a#adrenaline"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick one each life:"
+      },
+      {
+       "kind": "grant",
+       "text": "Flame Blade (Self) 1/Life Charge x5 (i) (ex)",
+       "href": "/spells/f#flameblade",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Gift of Fire (Self) 1/Life Charge x3 (i) (ex)",
+       "href": "/spells/g#giftoffire",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Ironskin (Self) 1/Life Charge x10 (i) (ex)",
+       "href": "/spells/i#ironskin",
+       "indented": true
+      }
+     ],
+     "subtypes": [
+      {
+       "name": "Greater Fire Elemental",
+       "text": "For a more dangerous (Tier 3) foe, pick two inherent enchantments."
+      },
+      {
+       "name": "Primal Fire Elemental",
+       "text": "For a very powerful (Tier 4) enemy, gain all three inherent enchantments and add Pyrotechnics 3/Life (m)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "elementalwater",
+   "name": "Elemental, Water",
+   "tier": 2,
+   "description": "These Elementals are brought forth from the Plane of Water. Massive, living waves, the Elementals are as changeable as the substance of which they are formed.",
+   "cards": [
+    {
+     "name": "Elemental, Water",
+     "garb": "A prominent blue crystal",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger, Hinged",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Natural Armor (T)",
+       "href": "/monsters/abilities#naturalarmor"
+      },
+      {
+       "kind": "grant",
+       "text": "Aquatic (T)",
+       "href": "/monsters/abilities#aquatic"
+      },
+      {
+       "kind": "grant",
+       "text": "Gift of Water (Self) 1/Life Charge x10 (i) (ex)",
+       "href": "/spells/g#giftofwater"
+      },
+      {
+       "kind": "grant",
+       "text": "Heal (Self) Unlimited (m)",
+       "href": "/spells/h#heal"
+      },
+      {
+       "kind": "grant",
+       "text": "Iceball 1 Balls/Unlimited (m)",
+       "href": "/spells/i#iceball"
+      }
+     ],
+     "subtypes": [
+      {
+       "name": "Greater Water Elemental",
+       "text": "For a more dangerous (Tier 3) foe, double the number of Iceballs."
+      },
+      {
+       "name": "Primal Water Elemental",
+       "text": "For a very powerful (Tier 4) enemy, also replace Gift of Water with 4pts of Magic Armor and Regeneration (Self) 1/Life (i) (ex)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "elfranger",
+   "name": "Elf Ranger",
+   "tier": 2,
+   "description": "Elves are graceful, seemingly immortal beings. Their thin limbs and beautiful features cause many to underestimate them – much to the dismay of their enemies.",
+   "cards": [
+    {
+     "name": "Elf Ranger",
+     "garb": "Pointed ears, natural colors, fine clothing",
+     "armor": "2pt (Worn)",
+     "shields": "Small",
+     "weapons": "Dagger, Short, Long, Bow, Magic Staff",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Avatar of Nature (A)",
+       "href": "/spells/a#avatarofnature"
+      },
+      {
+       "kind": "grant",
+       "text": "Pass Without Trace 1/Life (ex)",
+       "href": "/monsters/abilities#passwithouttrace"
+      },
+      {
+       "kind": "grant",
+       "text": "Shadow Step 1/Life (ex)",
+       "href": "/spells/s#shadowstep"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick one:"
+      },
+      {
+       "kind": "option",
+       "text": "Gain Magic User (Wizard 2) and Trickery (T).",
+       "name": "Dark Elf",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Gain Magic User (Healer 3). May not wear armor.",
+       "name": "High Elf",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Gain Magic User (Bard 3)",
+       "name": "Sea Elf",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Gain Magic User (Druid 2) and Tracking 1/Life Charge x5 (ex) (Ambulant)",
+       "name": "Wood Elf",
+       "indented": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "entanglingmass",
+   "name": "Entangling Mass",
+   "tier": 2,
+   "description": "Though they only seem to be heaps of rotting vegetation, unwary travelers pass by them only to be attacked. Not particularly intelligent they are rather violent, seeking to trap mammals and ingest them for nutrients",
+   "cards": [
+    {
+     "name": "Entangling Mass",
+     "garb": "A mass of shredded cloth, leaves and/or vines, ghillie suit.",
+     "armor": "5pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Short, Hinged",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Amorphous (T)",
+       "href": "/monsters/abilities#amorphous"
+      },
+      {
+       "kind": "grant",
+       "text": "Entangle 2 Balls/Unlimited (m)",
+       "href": "/spells/e#entangle"
+      },
+      {
+       "kind": "grant",
+       "text": "Hold Person 1/Life Charge x3 (m)",
+       "href": "/spells/h#holdperson"
+      },
+      {
+       "kind": "grant",
+       "text": "Planar Grounding 1/Refresh Charge x5 (m)",
+       "href": "/spells/p#planargrounding"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick one:"
+      },
+      {
+       "kind": "option",
+       "text": "Slow (T) and may wield Medium Shields",
+       "name": "Shamblehedge",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "May wield Small Shields",
+       "name": "Quickvine",
+       "indented": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ghost",
+   "name": "Ghost",
+   "tier": 2,
+   "description": "Hopelessly wandering the earth, these creatures are the life force of a restless, dead being. Some Ghosts are occasionally tied to a specific area, but many are free-roaming apparitions.",
+   "cards": [
+    {
+     "name": "Ghost",
+     "garb": "Wispy tattered fabric in grey or white, and/or ghostly mask.",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "None",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Blink Unlimited (ex) (Ambulant)",
+       "href": "/spells/b#blink"
+      },
+      {
+       "kind": "grant",
+       "text": "Innate 4/Life (ex)",
+       "href": "/spells/i#innate"
+      },
+      {
+       "kind": "grant",
+       "text": "Shove 2/Life Charge x5 (m)",
+       "href": "/spells/s#shove"
+      },
+      {
+       "kind": "grant",
+       "text": "Terror 1/Life Charge x5 (m)",
+       "href": "/spells/t#terror"
+      }
+     ],
+     "homebrewNote": "There are many kinds of spirits that haunt the realms of Amtgard. As a Tier 3 monster, a Poltergeist might have access to Heavy Thrown and Rocks, and may be more appropriate for a scenario where the Ghost must be able to physically contest an objective."
+    }
+   ]
+  },
+  {
+   "key": "ghoul",
+   "name": "Ghoul",
+   "tier": 2,
+   "description": "Ghouls are undead creatures that roam graveyards for carrion and unlucky travelers. Their horrifying powers allow them to transform one meal into a tool to hunt down the next.",
+   "cards": [
+    {
+     "name": "Ghoul",
+     "garb": "Ragged green and red tabard and a rotting appearance.",
+     "armor": "None",
+     "shields": "Medium",
+     "weapons": "Dagger, Short, Long (1)",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Regeneration (Self) 1/Life (i) (m)",
+       "href": "/spells/r#regeneration"
+      },
+      {
+       "kind": "grant",
+       "text": "Poison (Touch) 1/Life Charge x5 (ex)",
+       "href": "/spells/p#poison"
+      },
+      {
+       "kind": "grant",
+       "text": "Stun 1/Life Charge x10 (m)",
+       "href": "/spells/s#stun"
+      },
+      {
+       "kind": "grant",
+       "text": "Undead Minion (Other) Unlimited (m)",
+       "href": "/spells/u#undeadminion"
+      }
+     ],
+     "note": "Despite the listed frequency, remember that the enchantment itself allows only three active Undead Minions at a time."
+    }
+   ]
+  },
+  {
+   "key": "giant",
+   "name": "Giant",
+   "tier": 2,
+   "description": "Standing ten to fifteen feet tall, Giants are ponderous and intimidating brutes. Some Giants are attuned closely to the elements.",
+   "cards": [
+    {
+     "name": "Giant",
+     "garb": "Furs, leathers, and bones. For the elemental giants, a tabard prominently featuring your element.",
+     "armor": "3pt (Worn)",
+     "shields": "Large",
+     "weapons": "All Melee, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick one:"
+      },
+      {
+       "kind": "option",
+       "text": "Armor becomes 4pts (Worn) and gain Scavenge Unlimited (ex) and Shove 2/Life (m)",
+       "name": "Hill Giant",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Gain Iceball 1/Ball Unlimited (m) and Shatter 1/Life Charge x10 (m)",
+       "name": "Frost Giant",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Replace worn armor with Ironskin (Self) 1/Life (i) (m), and gain Fireball 3/Ball Unlimited (m)",
+       "name": "Fire Giant",
+       "indented": true
+      },
+      {
+       "kind": "option",
+       "text": "Gain Lightning Bolt 3/Ball Unlimited (m) and Call Lightning 2/Refresh (m)",
+       "name": "Storm Giant",
+       "indented": true
+      }
+     ],
+     "note": "Giants may only use Magic Balls at least 10” in diameter.",
+     "homebrewNote": "A Hill Giant could be easily adapted into an Ogre as a Tier 2 monster by removing <a href=\"/spells/s#scavenge\" data-ajax=\"false\">Scavenge</a> and replacing <a href=\"/spells/s#shove\" data-ajax=\"false\">Shove</a> with <a href=\"/spells/t#throw\" data-ajax=\"false\">Throw</a> 4/Life Charge x5 (m) to represent the Ogre’s extreme strength. For a quest, a game designer might allow a Giant to use normal-sized Magic Balls if no giant-scale Magic Balls can be sourced."
+    }
+   ]
+  },
+  {
+   "key": "giantspider",
+   "name": "Giant Spider",
+   "tier": 2,
+   "description": "Much larger and far more intelligent than their household counterparts, Giant Spiders are cunning, ruthless blood drinkers often found as the guardians of powerful Vampires or other evil Undead.",
+   "cards": [
+    {
+     "name": "Giant Spider",
+     "garb": "Spider legs and eyes",
+     "armor": "1pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Short, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Vampirism (Self) 1/Life (i) (ex)",
+       "href": "/spells/v#vampirism"
+      },
+      {
+       "kind": "grant",
+       "text": "Entangle 4 Balls/Unlimited (m) (Ambulant)",
+       "href": "/spells/e#entangle"
+      },
+      {
+       "kind": "grant",
+       "text": "Song of Determination Unlimited (ex)",
+       "href": "/spells/s#songofdetermination"
+      }
+     ],
+     "homebrewNote": "In a scenario, you might include areas of webs where the Giant Spiders are allowed to use <a href=\"/spells/s#shadowstep\" data-ajax=\"false\">Shadow Step</a> a few times each life - perhaps unless the webs are burned away."
+    }
+   ]
+  },
+  {
+   "key": "gnometinkerer",
+   "name": "Gnome Tinkerer",
+   "tier": 2,
+   "description": "Gnomes are a race of diminutive beings known as tinkerers and inventors that have mastered the construction and repair of gadgets and gizmos. They live and toil in their cluttered underground workshops. Occasionally they emerge, eager to show off their latest invention.",
+   "cards": [
+    {
+     "name": "Gnome Tinkerer",
+     "garb": "A conical hat or leather workman’s apron and gloves",
+     "armor": "1pt (Worn)",
+     "shields": "Small",
+     "weapons": "Dagger, Short, Heavy Thrown, Bows",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Mend 2/Life Charge x3 (ex)",
+       "href": "/spells/m#mend"
+      },
+      {
+       "kind": "grant",
+       "text": "Greater Mend 1/Life Charge x5 (ex)",
+       "href": "/spells/g#greatermend"
+      },
+      {
+       "kind": "grant",
+       "text": "Word of Mending 1/Refresh Charge x10 (ex)",
+       "href": "/spells/w#wordofmending"
+      }
+     ],
+     "homebrewNote": "A Gnome Alchemist might replace access to <a href=\"/spells/w#wordofmending\" data-ajax=\"false\">Word of Mending</a> with three Potions of their choosing."
+    }
+   ]
+  },
+  {
+   "key": "gorgon",
+   "name": "Gorgon",
+   "tier": 2,
+   "description": "An evil combination of human and snake, Gorgons are creatures so horrific in aspect that their mere visage is enough to turn a man to stone. Instead of hair, snakes writhe upon their head, and their lower bodies are often that of a giant serpent.",
+   "cards": [
+    {
+     "name": "Gorgon",
+     "garb": "Elegant garb with snakes added to hair.",
+     "armor": "2pt (Worn)",
+     "shields": "None",
+     "weapons": "Dagger, Short (1), Bow",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Poison Arrow Unlimited Arrow / Unlimited (ex)",
+       "href": "/spells/p#poisonarrow"
+      },
+      {
+       "kind": "grant",
+       "text": "Snaring Vines (Self) 2/Life Charge x10 (ex)",
+       "href": "/spells/s#snaringvines"
+      }
+     ],
+     "homebrewNote": "In a scenario, a more powerful (Tier 3) Gorgon might be given <a href=\"/spells/i#icyblast\" data-ajax=\"false\">Icy Blast</a> 2/Life (m) Charge x5. For a Legendary (Tier 4) challenge, consider further adding uses of <a href=\"/monsters/abilities#instant\" data-ajax=\"false\">Instant</a> to replicate Medusa’s gaze, which could petrify at a glance."
+    }
+   ]
+  },
+  {
+   "key": "gremlin",
+   "name": "Gremlin",
+   "tier": 2,
+   "description": "Gremlins are small, scaled humanoids that delight in mischief. They live to sabotage the plans of men, and to gloat over the wreckage and mayhem left in their wake. Young gremlins are covered in downy fur.",
+   "cards": [
+    {
+     "name": "Gremlin",
+     "garb": "White fur and spiked hair.",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger (1) or Short (1)",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Astral Intervention 2/Life (m) (Ambulant)",
+       "href": "/spells/a#astralintervention"
+      },
+      {
+       "kind": "grant",
+       "text": "Break Concentration 2/Life Charge x5 (m) (Ambulant)",
+       "href": "/spells/b#breakconcentration"
+      },
+      {
+       "kind": "grant",
+       "text": "Dispel Magic 2/Life Charge x10 (m)",
+       "href": "/spells/d#dispelmagic"
+      },
+      {
+       "kind": "grant",
+       "text": "Heat Weapon 2/Life Charge x5 (m)",
+       "href": "/spells/h#heatweapon"
+      },
+      {
+       "kind": "grant",
+       "text": "Insult 2/Life Charge x5 (m) (Ambulant)",
+       "href": "/spells/i#insult"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "halflingadventurer",
+   "name": "Halfling Adventurer",
+   "tier": 2,
+   "description": "Halflings are about the size of a human child. They are mirthful wanderers always interested in making new friends. They are well known for finding their way out of even the most dire of situations unharmed.",
+   "cards": [
+    {
+     "name": "Halfling Adventurer",
+     "garb": "Hairy feet, including prosthetics",
+     "armor": "2pt (Worn)",
+     "shields": "Medium",
+     "weapons": "Dagger, Short, Bows",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Monstrous Resistance (1) (T)",
+       "href": "/monsters/abilities#monstrousresistance"
+      },
+      {
+       "kind": "grant",
+       "text": "Pass Without Trace 1/Life Charge x5 (ex)",
+       "href": "/monsters/abilities#passwithouttrace"
+      }
+     ],
+     "note": "It can be fun for a Halfling player to explain how they avoided a particular spell - the more preposterous the explanation, the better!"
+    }
+   ]
+  },
+  {
+   "key": "hellhound",
+   "name": "Hellhound",
+   "tier": 2,
+   "description": "Hellhounds are lumbering, toothy canines of demonic visage and ruthless temperament. Most Hellhounds serve a dark master of some kind, but tales of free-range packs of these evil monstrosities abound.",
+   "cards": [
+    {
+     "name": "Hellhound",
+     "garb": "Red or black fur, tail and dog ears.",
+     "armor": "2pt (Worn)",
+     "shields": "None",
+     "weapons": "Dagger, Short, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flame Blade (Self) 1/Life (i) (m)",
+       "href": "/spells/f#flameblade"
+      },
+      {
+       "kind": "grant",
+       "text": "Dispel Magic 1/Life Charge x3 (m) (Ambulant)",
+       "href": "/spells/d#dispelmagic"
+      },
+      {
+       "kind": "grant",
+       "text": "Assassinate 2/Life (ex) (Ambulant)",
+       "href": "/spells/a#assassinate"
+      },
+      {
+       "kind": "grant",
+       "text": "Planar Grounding 2/Life (m)",
+       "href": "/spells/p#planargrounding"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "imp",
+   "name": "Imp",
+   "tier": 2,
+   "description": "The term Imp describes a variety of minor beings of the lower planes. These creatures are often found in the company of power-hungry mages, bound to them as familiars. Not so threatening on their own, they are opportunists with a knack for destruction.",
+   "cards": [
+    {
+     "name": "Imp",
+     "garb": "Small pointed horns",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger, Short, Hinged, Bow",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Assassinate (Unlimited)",
+       "href": "/spells/a#assassinate"
+      },
+      {
+       "kind": "grant",
+       "text": "Dimensional Rift 2/Life (m)",
+       "href": "/spells/d#dimensionalrift"
+      },
+      {
+       "kind": "grant",
+       "text": "Dragged Below 2/Life (m)",
+       "href": "/spells/d#draggedbelow"
+      },
+      {
+       "kind": "grant",
+       "text": "Shatter 2/Life (m)",
+       "href": "/spells/s#shatter"
+      },
+      {
+       "kind": "grant",
+       "text": "Teleport 2/Life (Self) (m)",
+       "href": "/spells/t#teleport"
+      }
+     ],
+     "note": "Pick one ability each life to add Charge x3 for the duration of that life."
+    }
+   ]
+  },
+  {
+   "key": "kitsune",
+   "name": "Kitsune",
+   "tier": 2,
+   "description": "Fox-folk of a rather mystical nature. Tricksters, prone to laughter as much as insult. Certainly not too proud to turn and run, but also rarely wise enough to forgo a parting shot.",
+   "cards": [
+    {
+     "name": "Kitsune",
+     "garb": "Fox ears and at least 2 tails. Suggested: carry a small white ball.",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger, Short, Magic Staff",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Magic User (Wizard 2)",
+       "href": "/monsters/abilities#magicuserclasslevel"
+      },
+      {
+       "kind": "grant",
+       "text": "Dervish (A)",
+       "href": "/spells/d#dervish"
+      },
+      {
+       "kind": "grant",
+       "text": "Swift Unlimited",
+       "href": "/spells/s#swift"
+      },
+      {
+       "kind": "grant",
+       "text": "Blessing Against Harm (Self) 1/Life (m)",
+       "href": "/spells/b#blessingagainstharm"
+      }
+     ],
+     "homebrewNote": "Many Kitsune carry a favored possession such as a white or gold ball. Consider a scenario where a Kitsune may desire its return, or avenge its theft. Particularly powerful Kitsune could use more levels of Wizard magic."
+    }
+   ]
+  },
+  {
+   "key": "lizardfolkshaman",
+   "name": "Lizardfolk Shaman",
+   "tier": 2,
+   "description": "Lizardfolk are humanoid lizards that are found everywhere, from deserts to swamps. Amongst them are capable shamans who specialize in binding and unbinding.",
+   "cards": [
+    {
+     "name": "Lizardfolk Shaman",
+     "garb": "Lizard tail",
+     "armor": "3pt (Worn)",
+     "shields": "Small",
+     "weapons": "Dagger, Short, Hinged (1), Magic Staff, Javelins",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Regeneration (Self) 1/Life (i) (m)",
+       "href": "/spells/r#regeneration"
+      },
+      {
+       "kind": "grant",
+       "text": "Abeyance 1 Ball/Unlimited (m)",
+       "href": "/spells/a#abeyance"
+      },
+      {
+       "kind": "grant",
+       "text": "Entangle 2 Balls/Unlimited (m)",
+       "href": "/spells/e#entangle"
+      },
+      {
+       "kind": "grant",
+       "text": "Force Bolt 2 Balls/Unlimited (m)",
+       "href": "/spells/f#forcebolt"
+      },
+      {
+       "kind": "grant",
+       "text": "Heal 1/Life Charge x3 (m) (Swift)",
+       "href": "/spells/h#heal"
+      },
+      {
+       "kind": "grant",
+       "text": "Greater Release 1/Life Charge x5 (m)",
+       "href": "/spells/g#greaterrelease"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "militia",
+   "name": "Militia",
+   "tier": 2,
+   "description": "Guards, soldiers, mercenaries, and even bandits who lack an aptitude for the mystical abilities of the realm of Amtgard can be represented with any combination of mundane equipment - what little help it may offer these poor souls.",
+   "cards": [
+    {
+     "name": "Militia",
+     "garb": "A tabard - especially one that matches other Militia monsters in the game or scenario.",
+     "armor": "6pt (Worn)",
+     "shields": "Large",
+     "weapons": "All",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Unenchantable (T)",
+       "href": "/monsters/abilities#unenchantable"
+      }
+     ],
+     "homebrewNote": "Depending on the needs of a quest scenario, you might consider limiting your militia forces to a lower amount of armor, limiting them to melee weapons, or other restrictions."
+    }
+   ]
+  },
+  {
+   "key": "minotaur",
+   "name": "Minotaur",
+   "tier": 2,
+   "description": "These savage creatures of legend have the head of a bull and the body of a giant man. They are dangerous, unpredictable and merciless. Only a fool would challenge one in its own lair, for they dwell in trap infested mazes where few have been known to escape.",
+   "cards": [
+    {
+     "name": "Minotaur",
+     "garb": "Bull-like mask, or (safe to wear) horns.",
+     "armor": "2pt (Magic)",
+     "shields": "Medium",
+     "weapons": "All Melee, Javelins",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Berserk (T)",
+       "href": "/spells/b#berserk"
+      },
+      {
+       "kind": "grant",
+       "text": "Adrenaline 1/Life (ex)",
+       "href": "/spells/a#adrenaline"
+      },
+      {
+       "kind": "grant",
+       "text": "Momentum 2/Life (ex) (Ambulant)",
+       "href": "/spells/m#momentum"
+      },
+      {
+       "kind": "grant",
+       "text": "Lost 3/Life Charge x10 (m)",
+       "href": "/spells/l#lost"
+      },
+      {
+       "kind": "grant",
+       "text": "Pass Without Trace 1/Life (ex)",
+       "href": "/monsters/abilities#passwithouttrace"
+      }
+     ],
+     "homebrewNote": "In a scenario with a Minotaur as the centerpiece, consider changing the frequency of <a href=\"/spells/a#adrenaline\" data-ajax=\"false\">Adrenaline</a> and <a href=\"/spells/m#momentum\" data-ajax=\"false\">Momentum</a> to Unlimited and increasing its Magic Armor somewhat to give the monster some longevity."
+    }
+   ]
+  },
+  {
+   "key": "orcbattlerager",
+   "name": "Orc Battlerager",
+   "tier": 2,
+   "description": "Orc Battleragers are amongst the mightiest of fighters. They are fearless warriors that never run from a fight, striking down foes without rest.",
+   "cards": [
+    {
+     "name": "Orc Battlerager",
+     "garb": "Greenish gray face paint or mask, furs on garb or armor.",
+     "armor": "4pt (Worn)",
+     "shields": "Large",
+     "weapons": "All Melee, Heavy Thrown, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Adrenaline 3/Life (ex)",
+       "href": "/spells/a#adrenaline"
+      },
+      {
+       "kind": "grant",
+       "text": "Insult 3/Life (m)",
+       "href": "/spells/i#insult"
+      },
+      {
+       "kind": "grant",
+       "text": "Rage 3/Life (ex) (Ambulant)",
+       "href": "/spells/r#rage"
+      },
+      {
+       "kind": "grant",
+       "text": "Scavenge 3/Life (ex)",
+       "href": "/spells/s#scavenge"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "raptor",
+   "name": "Raptor",
+   "tier": 2,
+   "description": "In wild places, ancient creatures still roam. These vicious carnivores resemble the dinosaurs of old. Their predatory instincts have sustained them for eons.",
+   "cards": [
+    {
+     "name": "Raptor",
+     "garb": "A scaled tabard and reptilian crest.",
+     "armor": "1pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Short, Hinged (1)",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Inherent Weapons (T)",
+       "href": "/monsters/abilities#inherentweapons"
+      },
+      {
+       "kind": "grant",
+       "text": "Natural Armor (T)",
+       "href": "/monsters/abilities#naturalarmor"
+      },
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "grant",
+       "text": "Adaptive Blessing 2/Life (Self) (ex)",
+       "href": "/spells/a#adaptiveblessing"
+      },
+      {
+       "kind": "grant",
+       "text": "Shadow Step 1/Life (ex)",
+       "href": "/spells/s#shadowstep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "satyrpiper",
+   "name": "Satyr Piper",
+   "tier": 2,
+   "description": "These hearty creatures have a human torso and the lower legs of a goat. Their love of parties and revelry is legendary.",
+   "cards": [
+    {
+     "name": "Satyr Piper",
+     "garb": "Goat horns, furry leggings, pan flutes",
+     "armor": "2pt (Worn)",
+     "shields": "None",
+     "weapons": "Dagger (1), Magic Staff",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Song of Power (Touch) 2/Life (m)",
+       "href": "/spells/s#songofpower"
+      },
+      {
+       "kind": "grant",
+       "text": "Song of Visit (Touch) Unlimited (m)",
+       "href": "/spells/s#songofvisit"
+      },
+      {
+       "kind": "grant",
+       "text": "Confidence 2/Life Charge x5 (ex) (Ambulant)",
+       "href": "/spells/c#confidence"
+      },
+      {
+       "kind": "grant",
+       "text": "Restoration 2/Life (ex) (Ambulant)",
+       "href": "/spells/r#restoration"
+      }
+     ],
+     "note": "The target of a Song must begin the chant to continue its effects."
+    }
+   ]
+  },
+  {
+   "key": "shroomkinmulchtender",
+   "name": "Shroomkin Mulchtender",
+   "tier": 2,
+   "description": "Woodland denizens that cultivate a variety of natural remedies and toxins to aid some and harm others. They are adept composters.",
+   "cards": [
+    {
+     "name": "Shroomkin Mulchtender",
+     "garb": "A mushroom hat or headwear",
+     "armor": "1pt (Worn)",
+     "shields": "Small",
+     "weapons": "Dagger, Short (1), Magic Staff",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Entangle 2 Balls/Unlimited (m)",
+       "href": "/spells/e#entangle"
+      },
+      {
+       "kind": "grant",
+       "text": "Summon Dead 2/Life (m)",
+       "href": "/spells/s#summondead"
+      },
+      {
+       "kind": "grant",
+       "text": "Steal Life Essence 2/Life (m)",
+       "href": "/spells/s#steallifeessence"
+      },
+      {
+       "kind": "grant",
+       "text": "Battlefield Triage 2/Refresh Charge x30 (Touch) (m)",
+       "href": "/spells/b#battlefieldtriage"
+      },
+      {
+       "kind": "grant",
+       "text": "Poison Glands 2/Refresh Charge x30 (Touch) (m)",
+       "href": "/spells/p#poisonglands"
+      },
+      {
+       "kind": "grant",
+       "text": "Snaring Vines 2/Refresh Charge x30 (Touch) (m)",
+       "href": "/spells/s#snaringvines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "spriggan",
+   "name": "Spriggan",
+   "tier": 2,
+   "description": "These woodland spirits are steadfast defenders of nature. Little is known about them except that they command powerful magic and always demand a high price for their benevolence.",
+   "cards": [
+    {
+     "name": "Spriggan",
+     "garb": "Leaf-patterned garb",
+     "armor": "4pt (worn)",
+     "shields": "None",
+     "weapons": "All Melee",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Sacred Blades (Self) 1/Life (i) (ex)",
+       "href": "/spells/s#sacredblades"
+      },
+      {
+       "kind": "grant",
+       "text": "Heal Unlimited (m)",
+       "href": "/spells/h#heal"
+      },
+      {
+       "kind": "grant",
+       "text": "Barkskin (Touch) 1/Life (m)",
+       "href": "/spells/b#barkskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Lightning Bolt 2 Balls/Unlimited (m)",
+       "href": "/spells/l#lightningbolt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "werewolflycanthrope",
+   "name": "Werewolf/Lycanthrope",
+   "tier": 2,
+   "description": "Feared creatures of legend who change form from human to beast. Lycanthropes enjoy the primal nature of the hunt and pursuing humans as the tastiest meal of all.",
+   "cards": [
+    {
+     "name": "Werewolf/Lycanthrope",
+     "garb": "Garb with shredded holes or open seams with fur poking from beneath.",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger, Short, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Lycanthropy (Self) 2/Life Charge x10 (i) (ex)",
+       "href": "/spells/l#lycanthropy"
+      },
+      {
+       "kind": "grant",
+       "text": "Tracking 2/Life Charge x3 (ex) (Ambulant)",
+       "href": "/spells/t#tracking"
+      },
+      {
+       "kind": "grant",
+       "text": "Terror 2/Life (m)",
+       "href": "/spells/t#terror"
+      },
+      {
+       "kind": "grant",
+       "text": "Pass Without Trace 1/Life Charge x3 (ex)",
+       "href": "/monsters/abilities#passwithouttrace"
+      }
+     ],
+     "homebrewNote": "In a quest scenario, a werewolf might disguise as a peasant or militia fighter in regular garb, only revealing themselves at the opportune moment. In some scenarios, the scenario designer may opt to have a Werewolf enchant others with <a href=\"/spells/l#lycanthropy\" data-ajax=\"false\">Lycanthropy</a>. Lycanthropes are known to come in a variety of predatory animal forms. Amongst the most common are wolves, rats, bears, tigers, and boars. This entry represents werewolves and similar creatures. Other Lycanthropes might trade away their keen <a href=\"/spells/t#tracking\" data-ajax=\"false\">Tracking</a> senses for other abilities - see the Beast monster for inspiration."
+    }
+   ]
+  },
+  {
+   "key": "zombie",
+   "name": "Zombie",
+   "tier": 2,
+   "description": "Foul and unfortunate creatures that are doomed to ever roam in search of brains to eat.",
+   "cards": [
+    {
+     "name": "Zombie",
+     "garb": "Ragged green and grey tabard and a rotting appearance.",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger, Short",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Hard to Kill (T)",
+       "href": "/monsters/abilities#hardtokill"
+      },
+      {
+       "kind": "grant",
+       "text": "Slow (T)",
+       "href": "/monsters/abilities#slow"
+      },
+      {
+       "kind": "grant",
+       "text": "Sheer Numbers (ex) 1/Refresh Charge x30",
+       "href": "/monsters/abilities#sheernumbers"
+      },
+      {
+       "kind": "grant",
+       "text": "Steal Life Essence (ex) Unlimited",
+       "href": "/spells/s#steallifeessence"
+      }
+     ],
+     "note": "A Zombie begins each life with zero uses of <a href=\"/monsters/abilities#sheernumbers\" data-ajax=\"false\">Sheer Numbers</a>.",
+     "homebrewNote": "Zombies come in a wide variety. Depending on your scenario, you might try removing the <a href=\"/monsters/abilities#slow\" data-ajax=\"false\">Slow</a> trait to make them a more mobile threat or giving them a bit of armor to encourage players to avoid them rather than engage. For a Tier 3 monster, you might use an ensorcelled Mummy with <a href=\"/spells/s#stoneskin\" data-ajax=\"false\">Stoneskin</a> (Self) 1/Life (i) (ex)."
+    }
+   ]
+  },
+  {
+   "key": "basilisk",
+   "name": "Basilisk",
+   "tier": 3,
+   "description": "Basilisks are fierce lizards with the heads of roosters that can paralyze their prey with a look. They are foul-tempered, always hungry, and relentless in battle.",
+   "cards": [
+    {
+     "name": "Basilisk",
+     "garb": "Rooster crest and a serpentine tail",
+     "armor": "None",
+     "shields": "Small",
+     "weapons": "Dagger, Short, Hinged",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Blessing Against Harm (Self) 3/Life (m)",
+       "href": "/spells/b#blessingagainstharm"
+      },
+      {
+       "kind": "grant",
+       "text": "Stoneskin (Self) 1/Life (i) (ex)",
+       "href": "/spells/s#stoneskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Abeyance 2/Ball Unlimited (m)",
+       "href": "/spells/a#abeyance"
+      },
+      {
+       "kind": "grant",
+       "text": "Snaring Vines (Self) 2/Life (m)",
+       "href": "/spells/s#snaringvines"
+      },
+      {
+       "kind": "grant",
+       "text": "Poison (Self) Unlimited (ex)",
+       "href": "/spells/p#poison"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "celestialavenger",
+   "name": "Celestial Avenger",
+   "tier": 3,
+   "description": "Celestial Avengers are sent to this plane to mete out wrath with their flaming blades of vengeance. They appear to be cloaked in a corona of light, with ethereal wings.",
+   "cards": [
+    {
+     "name": "Celestial Avenger",
+     "garb": "White garb and white feathered wings",
+     "armor": "4pt (Worn)",
+     "shields": "Large",
+     "weapons": "Dagger, Short, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flying (T)",
+       "href": "/monsters/abilities#flying"
+      },
+      {
+       "kind": "grant",
+       "text": "Sacred Blades (Self) 1/Life (i) (ex)",
+       "href": "/spells/s#sacredblades"
+      },
+      {
+       "kind": "grant",
+       "text": "Awe 2/Life (m)",
+       "href": "/spells/a#awe"
+      },
+      {
+       "kind": "grant",
+       "text": "Dispel Magic 1/Refresh Charge x10 (m)",
+       "href": "/spells/d#dispelmagic"
+      },
+      {
+       "kind": "grant",
+       "text": "Greater Heal Unlimited (m)",
+       "href": "/spells/g#greaterheal"
+      },
+      {
+       "kind": "grant",
+       "text": "Blessed Aura 3/Life (m)",
+       "href": "/spells/b#blessedaura"
+      }
+     ],
+     "homebrewNote": "In some scenarios, you might consider replacing Awe with the Ankh of Ran from the Rules of Play, which grants unlimited <a href=\"/spells/t#terror\" data-ajax=\"false\">Terror</a>, but only against targets bearing the <a href=\"/spells/u#undeadminion\" data-ajax=\"false\">Undead Minion</a>, <a href=\"/spells/v#vampirism\" data-ajax=\"false\">Vampirism</a>, or <a href=\"/spells/v#voidtouched\" data-ajax=\"false\">Void Touched</a> enchantments. (Which will work regardless of the target’s immunities.)"
+    }
+   ]
+  },
+  {
+   "key": "centaur",
+   "name": "Centaur",
+   "tier": 3,
+   "description": "A curious combination of human and horse, Centaurs tend to be brave denizens of the wilderland. Their mastery over their chosen domain is rivaled only by their mastery of archery.",
+   "cards": [
+    {
+     "name": "Centaur",
+     "garb": "Equine hind legs",
+     "armor": "2pt (Worn)",
+     "shields": "None",
+     "weapons": "Dagger, Short, Long, Bow",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Sleight of Mind (Self) 1/Life (i) (m)",
+       "href": "/spells/s#sleightofmind"
+      },
+      {
+       "kind": "grant",
+       "text": "Attuned (Self) 1/Life (i) (m)",
+       "href": "/spells/a#attuned"
+      },
+      {
+       "kind": "grant",
+       "text": "Greater Release 2/Life Charge x5 (m)",
+       "href": "/spells/g#greaterrelease"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick eight:"
+      },
+      {
+       "kind": "grant",
+       "text": "Poison Arrow 1/Arrow Unlimited (ex)",
+       "href": "/spells/p#poisonarrow",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Destruction Arrow 1/Arrow Unlimited (ex)",
+       "href": "/spells/d#destructionarrow",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Pinning Arrow 1/Arrow Unlimited (ex)",
+       "href": "/spells/p#pinningarrow",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Phase Arrow 1/Arrow Unlimited (ex)",
+       "href": "/spells/p#phasearrow",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Suppression Arrow 1/Arrow Unlimited (ex)",
+       "href": "/spells/s#suppressionarrow",
+       "indented": true
+      }
+     ],
+     "note": "May pick options multiple times"
+    }
+   ]
+  },
+  {
+   "key": "deadlyslime",
+   "name": "Deadly Slime",
+   "tier": 3,
+   "description": "It’s an animated puddle of acid, poison, corrosion and hunger. It eats by engulfing its victim and slowly dissolving them over the course of several months.",
+   "cards": [
+    {
+     "name": "Deadly Slime",
+     "garb": "Blobby and ooze-like garb",
+     "armor": "10pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Hinged",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Amorphous (T)",
+       "href": "/monsters/abilities#amorphous"
+      },
+      {
+       "kind": "grant",
+       "text": "Aquatic (T)",
+       "href": "/monsters/abilities#aquatic"
+      },
+      {
+       "kind": "grant",
+       "text": "Inherent Weapons (T)",
+       "href": "/monsters/abilities#inherentweapons"
+      },
+      {
+       "kind": "grant",
+       "text": "Slow (T)",
+       "href": "/monsters/abilities#slow"
+      },
+      {
+       "kind": "grant",
+       "text": "Hold Person 1/Life Charge x3 (m)",
+       "href": "/spells/h#holdperson"
+      }
+     ],
+     "homebrewNote": "If you need to make this monster more threatening, you might consider giving it <a href=\"/spells/e#entangle\" data-ajax=\"false\">Entangle</a> balls to use to keep its prey nearby, or give it uses of <a href=\"/spells/e#extension\" data-ajax=\"false\">Extension</a> to use on <a href=\"/spells/h#holdperson\" data-ajax=\"false\">Hold Person</a>."
+    }
+   ]
+  },
+  {
+   "key": "fiend",
+   "name": "Fiend",
+   "tier": 3,
+   "description": "Fiends are demonic humanoids that are usually brash, impulsive, and cruel. It is not uncommon for them to laugh after striking someone down in battle.",
+   "cards": [
+    {
+     "name": "Fiend",
+     "garb": "Red garb and black feathered wings",
+     "armor": "4pt (Worn)",
+     "shields": "Large",
+     "weapons": "Dagger, Short, Long, Hinged",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flying (T)",
+       "href": "/monsters/abilities#flying"
+      },
+      {
+       "kind": "grant",
+       "text": "Dispel Magic 1/Refresh Charge x10 (m)",
+       "href": "/spells/d#dispelmagic"
+      },
+      {
+       "kind": "grant",
+       "text": "Flame Blade (Self) 1/Life (i) (ex)",
+       "href": "/spells/f#flameblade"
+      },
+      {
+       "kind": "grant",
+       "text": "Terror 2/Life (m)",
+       "href": "/spells/t#terror"
+      },
+      {
+       "kind": "grant",
+       "text": "Steal Life Essence Unlimited (m)",
+       "href": "/spells/s#steallifeessence"
+      },
+      {
+       "kind": "grant",
+       "text": "Raise Dead 3/Life (m)",
+       "href": "/spells/r#raisedead"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gargoyle",
+   "name": "Gargoyle",
+   "tier": 3,
+   "description": "Gargoyles are fearsome, winged guardians and tireless foes in battle. Their stony hides advantage them against their fleshy foes.",
+   "cards": [
+    {
+     "name": "Gargoyle",
+     "garb": "Stone-like appearance and wings",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "Dagger, Short, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flying (T)",
+       "href": "/monsters/abilities#flying"
+      },
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "grant",
+       "text": "Banish 1/Life Charge x5 (m)",
+       "href": "/spells/b#banish"
+      },
+      {
+       "kind": "grant",
+       "text": "Stoneform 2/Life Charge x3 (ex)",
+       "href": "/spells/s#stoneform"
+      },
+      {
+       "kind": "grant",
+       "text": "Stoneskin 1/Life (i) (m)",
+       "href": "/spells/s#stoneskin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "harpy",
+   "name": "Harpy",
+   "tier": 3,
+   "description": "Harpies are humanoid avians of the worst temperament. They will gleefully eat anything that they can catch, or feast upon carrion. While they may attack ferociously, they are quick to flee from determined resistance.",
+   "cards": [
+    {
+     "name": "Harpy",
+     "garb": "Avian mask or beak.",
+     "armor": "1pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Short, Javelins, Heavy Thrown, Bow",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flying (T)",
+       "href": "/monsters/abilities#flying"
+      },
+      {
+       "kind": "grant",
+       "text": "Nimble (T)",
+       "href": "/monsters/abilities#nimble"
+      },
+      {
+       "kind": "grant",
+       "text": "Brutal Strike 3/Life (ex) (Ambulant)",
+       "href": "/spells/b#brutalstrike"
+      },
+      {
+       "kind": "grant",
+       "text": "Shove 3/Life (m)",
+       "href": "/spells/s#shove"
+      },
+      {
+       "kind": "pick",
+       "text": "Pick One:"
+      },
+      {
+       "kind": "grant",
+       "text": "Hold Person 1/Life Charge x5 (m)",
+       "href": "/spells/h#holdperson",
+       "indented": true
+      },
+      {
+       "kind": "grant",
+       "text": "Pinning Arrow 1/Arrow Unlimited (ex)",
+       "href": "/spells/p#pinningarrow",
+       "indented": true
+      }
+     ],
+     "homebrewNote": "This monster entry can be modified to represent any number of flying pests in a quest scenario. Consider removing everything but the traits and Short weapons to represent simple birds or bats, for example."
+    }
+   ]
+  },
+  {
+   "key": "scalor",
+   "name": "Scalor",
+   "tier": 3,
+   "description": "Scalors are hardy fish-people that live along coasts. They raid for whatever they happen to need or want. They prefer to trap their prey with nets and then swarm them.",
+   "cards": [
+    {
+     "name": "Scalor",
+     "garb": "Fish mask and shiny scales",
+     "armor": "3pt (Worn)",
+     "shields": "Small",
+     "weapons": "Javelins",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Aquatic (T)",
+       "href": "/monsters/abilities#aquatic"
+      },
+      {
+       "kind": "grant",
+       "text": "Entangle 2 Balls/Unlimited (m)",
+       "href": "/spells/e#entangle"
+      },
+      {
+       "kind": "grant",
+       "text": "Sheer Numbers 2/Life (ex)",
+       "href": "/monsters/abilities#sheernumbers"
+      }
+     ],
+     "homebrewNote": "This monster can very easily be adapted into merfolk or other sapient aquatic creatures. Consider merfolk that may use Great weapons shaped like tridents, or Sirens who can cast <a href=\"/spells/h#holdperson\" data-ajax=\"false\">Hold Person</a> a few times each life."
+    }
+   ]
+  },
+  {
+   "key": "treant",
+   "name": "Treant",
+   "tier": 3,
+   "description": "Trees given life and motion and consciousness, these massive creatures are at one with nature. They’re part of nature, in fact, and wield fearsome power in its defense.",
+   "cards": [
+    {
+     "name": "Treant",
+     "garb": "Bark textures, especially upon shields and the legs.",
+     "armor": "2pt (Magic)",
+     "shields": "Large",
+     "weapons": "All Melee, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "grant",
+       "text": "Golem 1/Life (i) (ex)",
+       "href": "/spells/g#golem"
+      },
+      {
+       "kind": "grant",
+       "text": "Snaring Vines (Self) 2/Life (ex)",
+       "href": "/spells/s#snaringvines"
+      },
+      {
+       "kind": "grant",
+       "text": "Stoneform 2/Life Charge x10 (ex)",
+       "href": "/spells/s#stoneform"
+      }
+     ],
+     "note": "When the game begins, pick a tree to treat as the “caster” of <a href=\"/spells/g#golem\" data-ajax=\"false\">Golem</a>. It will count as an Alternate Base and respawn point for you."
+    }
+   ]
+  },
+  {
+   "key": "troll",
+   "name": "Troll",
+   "tier": 3,
+   "description": "Slumped, ugly, and lanky, with gray or greenish hide and matted, stringy hair, trolls are as mean as they are persistent. Stories tell of angry trolls pursuing adventurers for days on end.",
+   "cards": [
+    {
+     "name": "Troll",
+     "garb": "Green or gray face paint with tusks",
+     "armor": "4pt (Magic)",
+     "shields": "Large",
+     "weapons": "Long, Great, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Troll Blood 1/Life (i) (ex)",
+       "href": "/spells/t#trollblood"
+      },
+      {
+       "kind": "grant",
+       "text": "Natural Armor (T)",
+       "href": "/monsters/abilities#naturalarmor"
+      },
+      {
+       "kind": "grant",
+       "text": "Hard to Kill (T)",
+       "href": "/monsters/abilities#hardtokill"
+      },
+      {
+       "kind": "grant",
+       "text": "Terror 2/Life (m)",
+       "href": "/spells/t#terror"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vampire",
+   "name": "Vampire",
+   "tier": 3,
+   "description": "Vampires are the ultimate form of parasite. They sustain their undead immortality with the blood of the living. Provided with regular “meals,” a vampire could virtually live forever.",
+   "cards": [
+    {
+     "name": "Vampire",
+     "garb": "Fangs and a black and red cloak",
+     "armor": "3pt (Worn)",
+     "shields": "Medium",
+     "weapons": "Dagger, Short, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Vampirism (Self) 1/Life Charge x30 (i) (ex)",
+       "href": "/spells/v#vampirism"
+      },
+      {
+       "kind": "grant",
+       "text": "Awe 3/Life Charge x10 (m)",
+       "href": "/spells/a#awe"
+      },
+      {
+       "kind": "grant",
+       "text": "Lost 3/Life Charge x10 (m)",
+       "href": "/spells/l#lost"
+      },
+      {
+       "kind": "grant",
+       "text": "Pass Without Trace 3/Life (ex)",
+       "href": "/monsters/abilities#passwithouttrace"
+      },
+      {
+       "kind": "grant",
+       "text": "Steal Life Essence 3/Life (ex)",
+       "href": "/spells/s#steallifeessence"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wraith",
+   "name": "Wraith",
+   "tier": 3,
+   "description": "Wraiths are a sort of poltergeist that harness malevolent energy to wield against their foes. Some seek revenge against an individual, while others lash out against any and all living creatures.",
+   "cards": [
+    {
+     "name": "Wraith",
+     "garb": "Black shroud, mesh, or obscured face and ragged black garb",
+     "armor": "None",
+     "shields": "None",
+     "weapons": "None",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Trickery (T)",
+       "href": "/spells/t#trickery"
+      },
+      {
+       "kind": "grant",
+       "text": "Gift of Air (Self) 1/Life (i) (m)",
+       "href": "/spells/g#giftofair"
+      },
+      {
+       "kind": "grant",
+       "text": "Blink 4/Life Charge x3 (ex) (Ambulant)",
+       "href": "/spells/b#blink"
+      },
+      {
+       "kind": "grant",
+       "text": "Ravage 2/Life Charge x5 (m)",
+       "href": "/spells/r#ravage"
+      },
+      {
+       "kind": "grant",
+       "text": "Phase Bolt 2 Balls/Unlimited (m)",
+       "href": "/spells/p#phasebolt"
+      }
+     ],
+     "note": "For the purpose of <a href=\"/spells/t#trickery\" data-ajax=\"false\">Trickery</a>, the bearer is not the cause of the Insubstantial state if they are forced into the Insubstantial state due to <a href=\"/spells/g#giftofair\" data-ajax=\"false\">Gift of Air</a>.",
+     "homebrewNote": "As a particularly fearsome (Tier 4) sort of Wraith, a Banshee might also have <a href=\"/spells/f#fingerofdeath\" data-ajax=\"false\">Finger of Death</a> 2/Life Charge x5."
+    }
+   ]
+  },
+  {
+   "key": "dragon",
+   "name": "Dragon",
+   "tier": 4,
+   "description": "These terrifying reptilian beasts are cunning and cruel creatures. Nothing pleases a Dragon more than to sack a kingdom, hoard all of its treasures in one place and nest on the pile for a century or two.",
+   "cards": [
+    {
+     "name": "Dragon",
+     "garb": "Garb or armor with the suggestion of scales, draconic wings.",
+     "armor": "6pt (Magic)",
+     "shields": "None",
+     "weapons": "All Melee, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flying (T)",
+       "href": "/monsters/abilities#flying"
+      },
+      {
+       "kind": "grant",
+       "text": "Mighty (T)",
+       "href": "/monsters/abilities#mighty"
+      },
+      {
+       "kind": "grant",
+       "text": "Inherent Weapons (T)",
+       "href": "/monsters/abilities#inherentweapons"
+      },
+      {
+       "kind": "grant",
+       "text": "Thick Skin (T)",
+       "href": "/monsters/abilities#thickskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Monstrous Resistance (3) (T)",
+       "href": "/monsters/abilities#monstrousresistance"
+      },
+      {
+       "kind": "grant",
+       "text": "Elemental Barrage 1/Life Charge x10 (m)",
+       "href": "/spells/e#elementalbarrage"
+      },
+      {
+       "kind": "grant",
+       "text": "Fireball 10 Balls / Unlimited (m)",
+       "href": "/spells/f#fireball"
+      },
+      {
+       "kind": "grant",
+       "text": "Steal Life Essence 3/Life (ex)",
+       "href": "/spells/s#steallifeessence"
+      },
+      {
+       "kind": "grant",
+       "text": "Throw 2/Life Charge x10 (m) (Instant)",
+       "href": "/spells/t#throw"
+      }
+     ],
+     "homebrewNote": "Dragons come in all shapes, colors, and temperaments. Consider a dragon that breathes lightning, or perhaps an underwater dragon that swims rather than flies."
+    },
+    {
+     "name": "Great Wyrm",
+     "garb": "Garb or armor with the suggestion of scales, draconic wings.",
+     "armor": "6pt (Magic)",
+     "shields": "None",
+     "weapons": "All Melee, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Mighty (T)",
+       "href": "/monsters/abilities#mighty"
+      },
+      {
+       "kind": "grant",
+       "text": "Inherent Weapons (T)",
+       "href": "/monsters/abilities#inherentweapons"
+      },
+      {
+       "kind": "grant",
+       "text": "Thick Skin (T)",
+       "href": "/monsters/abilities#thickskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Monstrous Resistance (3) (T)",
+       "href": "/monsters/abilities#monstrousresistance"
+      },
+      {
+       "kind": "grant",
+       "text": "Teleport 2/Life (m)",
+       "href": "/spells/t#teleport"
+      },
+      {
+       "kind": "grant",
+       "text": "Shove 8/Life Charge x3 (m) (Instant)",
+       "href": "/spells/s#shove"
+      },
+      {
+       "kind": "grant",
+       "text": "Throw 2/Life Charge x5 (m) (Instant)",
+       "href": "/spells/t#throw"
+      }
+     ],
+     "homebrewNote": "This Dragon is a simpler (but no less potent) threat than typical. It is a powerful melee combatant that can avoid being swarmed by rapidly Shoving and Throwing foes away - it’ll take teamwork to overcome it."
+    },
+    {
+     "name": "Mystical Dragon",
+     "garb": "Garb or armor with the suggestion of scales, draconic wings.",
+     "armor": "6pt (Magic)",
+     "shields": "None",
+     "weapons": "All Melee, Rocks",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flying (T)",
+       "href": "/monsters/abilities#flying"
+      },
+      {
+       "kind": "grant",
+       "text": "Mighty (T)",
+       "href": "/monsters/abilities#mighty"
+      },
+      {
+       "kind": "grant",
+       "text": "Inherent Weapons (T)",
+       "href": "/monsters/abilities#inherentweapons"
+      },
+      {
+       "kind": "grant",
+       "text": "Thick Skin (T)",
+       "href": "/monsters/abilities#thickskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Monstrous Resistance (3) (T)",
+       "href": "/monsters/abilities#monstrousresistance"
+      },
+      {
+       "kind": "grant",
+       "text": "Magic User (Bard 2)",
+       "href": "/monsters/abilities#magicuserclasslevel"
+      },
+      {
+       "kind": "grant",
+       "text": "Magic User (Druid 2)",
+       "href": "/monsters/abilities#magicuserclasslevel"
+      },
+      {
+       "kind": "grant",
+       "text": "Magic User (Healer 2)",
+       "href": "/monsters/abilities#magicuserclasslevel"
+      },
+      {
+       "kind": "grant",
+       "text": "Magic User (Wizard 2)",
+       "href": "/monsters/abilities#magicuserclasslevel"
+      }
+     ],
+     "homebrewNote": "This Dragon is fairly complex, but has access to a variety of useful spells that can make it a complex foe or helpful ally in a scenario. The game designer should give the Dragon player some guidance as to their objective in the scenario and what their spell lists should look like."
+    }
+   ]
+  },
+  {
+   "key": "hydrakraken",
+   "name": "Hydra/Kraken",
+   "tier": 4,
+   "description": "Hydras are huge, usually reptilian, monsters invariably equipped with two or more heads. They are always vicious, hungry creatures, wreaking havoc upon their surroundings.",
+   "cards": [
+    {
+     "name": "Hydra Body",
+     "garb": "Grey scales",
+     "armor": "3pt (Magic)",
+     "shields": "Large",
+     "weapons": "Short, Long",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Enlightened Soul (T)",
+       "href": "/spells/e#enlightenedsoul"
+      },
+      {
+       "kind": "grant",
+       "text": "Slow (T)",
+       "href": "/monsters/abilities#slow"
+      },
+      {
+       "kind": "grant",
+       "text": "Thick Skin (T)",
+       "href": "/monsters/abilities#thickskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Monstrous Resistance (2) (T)",
+       "href": "/monsters/abilities#monstrousresistance"
+      },
+      {
+       "kind": "grant",
+       "text": "Protection from Magic 1/Life (i) (ex)",
+       "href": "/spells/p#protectionfrommagic"
+      },
+      {
+       "kind": "grant",
+       "text": "Greater Resurrect 1/Life Charge x5 (m)",
+       "href": "/spells/g#greaterresurrect"
+      },
+      {
+       "kind": "grant",
+       "text": "Heal 1/Life Charge x5 (m)",
+       "href": "/spells/h#heal"
+      },
+      {
+       "kind": "grant",
+       "text": "Instant 3/Life",
+       "href": "/monsters/abilities#instant"
+      }
+     ],
+     "note": "When the Hydra Body is killed, its Heads may no longer use <a href=\"/monsters/abilities#sheernumbers\" data-ajax=\"false\">Sheer Numbers</a>.",
+     "homebrewNote": "This monster can be adapted into a Kraken for aquatic adventures - simply consider the tail and heads to be tentacles, and give all parts the <a href=\"/monsters/abilities#aquatic\" data-ajax=\"false\">Aquatic</a> trait."
+    },
+    {
+     "name": "Hydra Tail",
+     "garb": "Grey scales and a large tail",
+     "armor": "3pt (Magic)",
+     "shields": "None",
+     "weapons": "Great, Hinged",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Monstrous Resistance (1)",
+       "href": "/monsters/abilities#monstrousresistance"
+      },
+      {
+       "kind": "grant",
+       "text": "Thick Skin (T)",
+       "href": "/monsters/abilities#thickskin"
+      },
+      {
+       "kind": "grant",
+       "text": "Mighty (T)",
+       "href": "/monsters/abilities#mighty"
+      }
+     ]
+    },
+    {
+     "name": "Hydra Head",
+     "garb": "Grey scales and a reptilian mask or hat.",
+     "armor": "1pt (Magic)",
+     "shields": "Small",
+     "weapons": "All Melee",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Strong (T)",
+       "href": "/monsters/abilities#strong"
+      },
+      {
+       "kind": "grant",
+       "text": "Poison 1/Life (i) (ex)",
+       "href": "/spells/p#poison"
+      },
+      {
+       "kind": "grant",
+       "text": "Sheer Numbers Unlimited (ex) (Ambulant)",
+       "href": "/monsters/abilities#sheernumbers"
+      }
+     ],
+     "note": "When the Hydra Body is killed, its Heads may no longer use <a href=\"/monsters/abilities#sheernumbers\" data-ajax=\"false\">Sheer Numbers</a>."
+    }
+   ]
+  },
+  {
+   "key": "phoenix",
+   "name": "Phoenix",
+   "tier": 4,
+   "description": "The Phoenix is a legendary eagle-like bird that destroys itself in fire at the end of its five-hundred-year lifetime, and from whose ashes springs a new Phoenix. It is a symbol of immortality and of Amtgard.",
+   "cards": [
+    {
+     "name": "Phoenix",
+     "garb": "Feathered wings and/or a beak. Garb of red, orange and yellow with flame patterns.",
+     "armor": "6pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Short, Magic Staff",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Flying (T)",
+       "href": "/monsters/abilities#flying"
+      },
+      {
+       "kind": "grant",
+       "text": "Phoenix Tears 1/Life (i) (ex)",
+       "href": "/spells/p#phoenixtears"
+      },
+      {
+       "kind": "grant",
+       "text": "Mass Healing 1/Life (i) (ex)",
+       "href": "/spells/m#masshealing"
+      },
+      {
+       "kind": "grant",
+       "text": "Heal Unlimited (m)",
+       "href": "/spells/h#heal"
+      },
+      {
+       "kind": "grant",
+       "text": "Resurrect Unlimited (m)",
+       "href": "/spells/r#resurrect"
+      }
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "title": "",
+     "text": "<b>Note</b>: Phoenix is out of alphabetical order for layout reasons! The PDF is correct."
+    }
+   ]
+  },
+  {
+   "key": "lich",
+   "name": "Lich",
+   "tier": 4,
+   "description": "Liches are mages who have used their magical skill to prolong their existence by becoming undead. Their long lives offer them ample time to learn the true depths of Death magic, and they are rarely without minions.",
+   "cards": [
+    {
+     "name": "Lich",
+     "garb": "A skull mask and robes or other “undead” looking garb and makeup.",
+     "armor": "1pt (Magic)",
+     "shields": "None",
+     "weapons": "Dagger, Magic Staff",
+     "abilities": [
+      {
+       "kind": "grant",
+       "text": "Magic User (Wizard 5)",
+       "href": "/monsters/abilities#magicuserclasslevel"
+      },
+      {
+       "kind": "grant",
+       "text": "Magic User (Healer 5)",
+       "href": "/monsters/abilities#magicuserclasslevel"
+      },
+      {
+       "kind": "grant",
+       "text": "Necromancer (A)",
+       "href": "/spells/n#necromancer"
+      },
+      {
+       "kind": "grant",
+       "text": "Monstrous Resistance (3) (T)",
+       "href": "/monsters/abilities#monstrousresistance"
+      },
+      {
+       "kind": "grant",
+       "text": "Terror 2/Life Charge x3 (m)",
+       "href": "/spells/t#terror"
+      }
+     ],
+     "homebrewNote": "A common theme for Liches is that they have hidden, stored, or magically altered their soul in such a way that they cannot die through normal means. If they’ve placed it into an object, that object might have to be destroyed before they can truly be defeated. If you’d like to adjust the power level of the Lich, consider removing <a href=\"/spells/n#necromancer\" data-ajax=\"false\">Necromancer</a> to change its spell list limitations."
+    }
+   ],
+   "extras": [
+    {
+     "title": "Sample Lich Magic User Spell Lists",
+     "text": "<b>Healer</b><br><b>Wizard</b><br><br><b>Equipment:</b><br>Short Weapon x1<br>Small Shield<br><b>Magic Balls:</b><br>Abeyance x1<br>Entangle x2<br>Iceball x3<br><b>Verbals:</b><br>Raise Dead<br>10/Life Charge x3<br>Steal Life Essence<br>4/Refresh Charge x3<br>Undead Minion<br>1/Refresh Charge x3<br><b>Meta-Magic:</b><br>Innate 2/Life<br>Swift 2/Life<br><b>Magic Balls:<br></b>Force Bolt x12<br>Lightning Bolt x4<br><b>Verbals:</b><br>Contagion<br>1/Refresh Charge x3<br>Dragged Below<br>8/Refresh Charge x3<br>Heat Weapon<br>12/Life<br>Pyrotechnics<br>4/Refresh<br>Ravage<br>4/Life Charge x3<br>Wounding<br>4/Refresh Charge x3"
+    }
+   ]
+  }
+ ],
+ "abilities": {
+  "amorphous": {
+   "name": "Amorphous",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer has only one hit location, comprising all of their limbs and their torso. Bearer is unaffected by the <a href=\"/spells/w#wounding\" data-ajax=\"false\">Wounding</a> spell.",
+   "l": "Bearer may not use Worn armor."
+  },
+  "aquatic": {
+   "name": "Aquatic",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer ignores the effects of Water Terrain and similar Terrain indicated by the reeve or game designer."
+  },
+  "flying": {
+   "name": "Flying",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer ignores the effects of all Terrain, unless otherwise indicated by the reeve or game designer."
+  },
+  "hardtokill": {
+   "name": "Hard to Kill",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer dies to wounds only after taking wounds on all limbs or one wound to the torso.",
+   "n": "Wounds Kill effects will kill the bearer as normal. Wounds delivered by Phasing weapons or effects do not bypass Hard to Kill."
+  },
+  "inherentweapons": {
+   "name": "Inherent Weapons",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer’s wielded melee weapons cannot be destroyed.",
+   "n": "Phasing abilities ignore this Trait as normal."
+  },
+  "instant": {
+   "name": "Instant",
+   "t": "//Meta-Magic//",
+   "s": "Neutral",
+   "i": "\"Instant\"",
+   "e": "The name of an ability can be used in place of its Incantation.",
+   "l": "May not be used on the Charge incantation."
+  },
+  "magicuserclasslevel": {
+   "name": "Magic User (Class, Level)",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "This Monster is a Magic User, and must have an empty hand to cast abilities and may only wield Magic Staves alongside a Dagger, similarly to Bards, Druids, Healers, and Wizards. Player may purchase five points of magic from each level from the class listed, up to the level indicated. Unused points from higher levels can be rolled down to lower levels. A list of all magic purchased must be carried at all times. If a monster has this ability for multiple classes, each spell list must be tracked separately."
+  },
+  "mighty": {
+   "name": "Mighty",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer's wielded melee weapons are Armor Destroying and Shield Destroying."
+  },
+  "monstrousresistance": {
+   "name": "Monstrous Resistance (#)",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer may Resist the indicated number of sources during each life. When this ability is activated, bearer must announce “Resist”. Monstrous Resistance is never bypassed by Phasing abilities or <a href=\"/spells/s#sacredblades\" data-ajax=\"false\">Sacred Blades</a>."
+  },
+  "naturalarmor": {
+   "name": "Natural Armor",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Effects that heal wounds may instead repair the bearer’s Magic Armor as per <a href=\"/spells/m#mend\" data-ajax=\"false\">Mend</a>."
+  },
+  "nimble": {
+   "name": "Nimble",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer does not take Wounds to limbs from projectile weapons or arrows."
+  },
+  "passwithouttrace": {
+   "name": "Pass Without Trace",
+   "t": "Verbal",
+   "s": "Neutral",
+   "r": "Self",
+   "i": "\"I pass without trace\"",
+   "e": "Bearer is affected as per <a href=\"/spells/l#lost\" data-ajax=\"false\">Lost</a>. Pass Without Trace may be cast while moving."
+  },
+  "sheernumbers": {
+   "name": "Sheer Numbers",
+   "t": "Verbal",
+   "s": "Spirit",
+   "r": "Self",
+   "i": "\"“Avenge me!” immediately after dying\"",
+   "e": "Caster returns to life with their wounds healed. All enchantments are removed, and all carried equipment is fully repaired. Caster becomes Insubstantial. While Insubstantial in this way, the caster can move directly to base, or can move as they wish as long as they remain within 50' from their starting point.",
+   "l": "Caster may not end State within 10’ of a living enemy. May not be affected by <a href=\"/spells/c#confidence\" data-ajax=\"false\">Confidence</a>, <a href=\"/spells/e#empower\" data-ajax=\"false\">Empower</a>, <a href=\"/spells/i#innate\" data-ajax=\"false\">Innate</a>, nor <a href=\"/spells/r#restoration\" data-ajax=\"false\">Restoration</a>.",
+   "n": "Inherent Enchantments are reapplied to the caster upon using Sheer Numbers as if they had just respawned."
+  },
+  "slow": {
+   "name": "Slow",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer shall move at a slow walking pace, except while dead, Insubstantial or Invulnerable."
+  },
+  "strong": {
+   "name": "Strong",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer's wielded melee weapons are Armor Breaking and Shield Crushing."
+  },
+  "thickskin": {
+   "name": "Thick Skin",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Bearer’s Magic Armor is unaffected by Armor Breaking and Armor Destroying. The armor loses one point of value in the location struck."
+  },
+  "unenchantable": {
+   "name": "Unenchantable",
+   "t": "Trait",
+   "s": "Neutral",
+   "r": "Self",
+   "e": "Player may not be enchanted by other players."
+  }
+ },
+ "items": {
+  "werewolffang": {
+   "name": "Werewolf Fang",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "1/Refresh",
+   "i": "“By this fang” + the Lycanthropy Incantation",
+   "m": "An oversized wolf tooth on a cord or chain.",
+   "e": "Player casts <a href=\"/spells/l#lycanthropy\" data-ajax=\"false\">Lycanthropy</a> (m). During the week of the full moon, the Range changes to Touch, and the item may be used an additional time each Refresh."
+  },
+  "spookydoll": {
+   "name": "Spooky Doll",
+   "t": "Trinket",
+   "use": "1/Refresh",
+   "i": "“By this doll” + the Terror Incantation",
+   "m": "A raggedy doll",
+   "e": "Target player is affected as per <a href=\"/spells/t#terror\" data-ajax=\"false\">Terror</a> as if the doll were the caster. After casting, the doll may be thrown and moved."
+  },
+  "forgemittens": {
+   "name": "Forge Mittens",
+   "t": "Talisman",
+   "use": "Always on while worn on the hands",
+   "m": "A pair of brown or red leather gauntlets or padded mitts.",
+   "e": "Player may wield weapons that are affected by <a href=\"/spells/h#heatweapon\" data-ajax=\"false\">Heat Weapon</a>. While doing so, their wielded melee weapons have the Shield Crushing and Armor Breaking special effects."
+  },
+  "theaccursedblade": {
+   "name": "The Accursed Blade",
+   "t": "Talisman",
+   "use": "Always on while carried",
+   "m": "A Long weapon with a black cover and green decorations. Must have a red Enchantment strip tied to it.",
+   "e": "Player gains <a href=\"/spells/b#brutalstrike\" data-ajax=\"false\">Brutal Strike</a> 1/Life Charge x5 (ex) (<a href=\"/spells/a#ambulant\" data-ajax=\"false\">Ambulant</a>)."
+  },
+  "ringofpower": {
+   "name": "Ring of Power",
+   "t": "Artifact",
+   "use": "Always on while carried",
+   "m": "A ring bearing arcane script or runes",
+   "e": "Player is Resistant to the first Wound they would suffer from each other player during each life."
+  },
+  "hornofresurrection": {
+   "name": "Horn of Resurrection",
+   "t": "Artifact",
+   "r": "Self",
+   "use": "1/Refresh",
+   "i": "Sounding the horn",
+   "m": "A horn that can make a noise audible to 20’",
+   "e": "All dead allies within 20’ may return to their base and immediately Respawn upon arrival."
+  },
+  "daggerofinfinitepenetration": {
+   "name": "Dagger of Infinite Penetration",
+   "t": "Artifact",
+   "use": "Always on",
+   "m": "A Heavy Thrown weapon shaped like a Dagger",
+   "e": "This Thrown Weapon is Shield Destroying, Phasing, and ignores armor.",
+   "n": "While most projectiles that impart Special Effects do not require announcement of their Special Effects, the bearer of the Dagger of Infinite Penetration should announce “Shield Destroying”, “Phasing”, or “ignores armor” as appropriate."
+  }
+ },
+ "templates": {
+  "rules": [
+   "While some of the monsters in this book might represent a typical Elf ranger, Dwarf battlesmith, and so forth, many players seek to incorporate fantastical flavor into their persona as they play a standard class. You can use one of these templates to augment or alter your usual abilities, with permission from your local game runner.",
+   "In order to use any of these templates, you must meet the garb requirements for the associated monster and also wear the appropriate class sash for the class you are playing as well as two Eye Class Symbols.",
+   "All benefits from Templates replace the Look the Part bonus that you’d typically receive from your class. Additionally, <b>Monster Templates may not be paired with Archetypes.</b>",
+   "Monster Template abilities are tracked separately from Class abilities and may not be modified or affected by abilities from a player's class, such as Meta-Magics or Experienced."
+  ],
+  "footnotes": [
+   "*One cannot utilize the Goblin template while wearing more than 1pt of worn armor."
+  ],
+  "templates": [
+   {
+    "monster": "Beastfolk",
+    "footnote": false,
+    "benefit": "Song of Survival (Self) 2/Refresh (ex)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Song of Survival (Self) 2/Refresh (ex)",
+      "href": "/spells/s#songofsurvival"
+     }
+    ]
+   },
+   {
+    "monster": "Celestial",
+    "footnote": false,
+    "benefit": "Greater Heal 2/Refresh (m)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Greater Heal 2/Refresh (m)",
+      "href": "/spells/g#greaterheal"
+     }
+    ]
+   },
+   {
+    "monster": "Dwarf",
+    "footnote": false,
+    "benefit": "Greater Harden (Self) 2/Refresh (ex)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Greater Harden (Self) 2/Refresh (ex)",
+      "href": "/spells/g#greaterharden"
+     }
+    ]
+   },
+   {
+    "monster": "Dragon",
+    "footnote": false,
+    "benefit": "Throw 2/Refresh (m)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Throw 2/Refresh (m)",
+      "href": "/spells/t#throw"
+     }
+    ]
+   },
+   {
+    "monster": "Elf",
+    "footnote": false,
+    "benefit": "Pass Without Trace 2/Refresh (ex)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Pass Without Trace 2/Refresh (ex)",
+      "href": "/monsters/abilities#passwithouttrace"
+     }
+    ]
+   },
+   {
+    "monster": "Fiend",
+    "footnote": false,
+    "benefit": "Raise Dead 2/Refresh (m)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Raise Dead 2/Refresh (m)",
+      "href": "/spells/r#raisedead"
+     }
+    ]
+   },
+   {
+    "monster": "Goblin",
+    "footnote": true,
+    "benefit": "Fragile (T), Sheer Numbers (ex) 2/Refresh",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Fragile (T)"
+     },
+     {
+      "kind": "grant",
+      "text": "Sheer Numbers (ex) 2/Refresh",
+      "href": "/monsters/abilities#sheernumbers"
+     }
+    ]
+   },
+   {
+    "monster": "Orc",
+    "footnote": false,
+    "benefit": "Rage 1/Refresh (ex) (Ambulant)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Rage 1/Refresh (ex) (Ambulant)",
+      "href": "/spells/r#rage"
+     }
+    ]
+   },
+   {
+    "monster": "Spriggan",
+    "footnote": false,
+    "benefit": "Barkskin (Other) 2/Refresh (m)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Barkskin (Other) 2/Refresh (m)",
+      "href": "/spells/b#barkskin"
+     }
+    ]
+   },
+   {
+    "monster": "Skeleton",
+    "footnote": false,
+    "benefit": "True Grit 2/Refresh (ex)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "True Grit 2/Refresh (ex)",
+      "href": "/spells/t#truegrit"
+     }
+    ]
+   },
+   {
+    "monster": "Vampire",
+    "footnote": false,
+    "benefit": "Steal Life Essence 2/Refresh (ex)",
+    "grants": [
+     {
+      "kind": "grant",
+      "text": "Steal Life Essence 2/Refresh (ex)",
+      "href": "/spells/s#steallifeessence"
+     }
+    ]
+   }
+  ]
+ },
+ "chapters": {
+  "About This Book": [
+   {
+    "title": "About This Book",
+    "text": "This book is not intended to be a standalone set of rules. It must be used in conjunction with the Amtgard Rules of Play Version 8, and it assumes a basic familiarity with those rules. The Amtgard Rules of Play supersedes all Monster supplements and handbooks in case of disputes.",
+    "key": "aboutthisbook",
+    "intro": true
+   }
+  ],
+  "The Monster Class": [
+   {
+    "title": "The Monster Class",
+    "text": "There are four broad classifications of monster, suitable for different circumstances. To play a Monster of a given type in a Class Battlegame, a certain number of levels are required, in addition to permission from the game designer.<br><br><b>Type of Monster</b><br><b>Min Level</b><br><br>Standard Monsters (Tier 1)<br>1+<br><br>Advanced Monsters (Tier 2)<br>4+<br><br>Scenario Monsters (Tier 3)<br>6+<br><br>Legendary Monsters (Tier 4)<br>—-<br><br>Standard Monsters are meant to approximately align with the power level of a 1st, 2nd, or 3rd level player of another class, while Advanced Monsters are designed to be an approximate match for a 6th level player. Scenario and Legendary Monsters are designed primarily for scenarios, and may not be appropriate for all class battlegames. A player may play any monster at the discretion of the game runner or scenario organizer.<br><br>A player playing a Monster in a class battlegame should wear two Eye Class Symbols. Players playing Advanced or Scenario monsters should make their abilities known to the other players, and explain any Monster abilities, if necessary. A Monster player should keep their ability list on them at all times in a battlegame.",
+    "key": "themonsterclass",
+    "intro": true
+   }
+  ],
+  "Monster Mechanics": [
+   {
+    "title": "Monster Armor",
+    "text": "Some monsters have built-in Magic Armor, which is granted as a Trait. A monster that has four points of Monster armor will have <b>4pt (Magic) </b>written into their Armor line. Monster Armor:<ul><li>Behaves identically to magic armor.</li><li>Cannot be combined with other types of armor.</li></ul>",
+    "key": "monsterarmor"
+   },
+   {
+    "title": "Inherent Enchantments",
+    "text": "These Enchantments are automatically cast upon a monster when they start a scenario, respawn, or cast Sheer Numbers. For example, a monster may be written as having <b>Gift of Air (i)</b>. Inherent enchantments differ from Traits in that they can be Dispelled or removed and should be announced upon engagement with other players. If a player is already at their Enchantment limit when an Inherent enchantment would be applied, they may choose which Enchantment(s) to lose to meet their Enchantment limit.",
+    "key": "inherentenchantments"
+   }
+  ],
+  "Monster Format": [
+   {
+    "title": "Monster Format",
+    "text": "<b>Description: </b>This includes physical descriptions and roleplaying tips.<br><br><b>Garb</b><br>Garb that is suggested to denote playing the monster.<br>Some identifying garb features may be difficult to make work cheaply, durably, and comfortably for regular Amtgard combat. A player may use alternative key identifying features of the Monster in lieu of the standard garb requirement. For example, a player may paint fairy wings on a tabard instead of wearing wings which might get in the way of combat, or a Halfling Adventurer may wear belt favors showing hairy feet instead of wearing some sort of covers or prosthetic feet.<br>Accommodations should be called out before a game or scenario begins. So long as these features are readily identifiable as the Monster being played, and are as easy to see as the standard garb, alternate garb should be accepted.<br><br><b>Armor</b><br>This indicates the maximum amount of armor the monster may wear in each location, or amount of Magic Armor.<br><br><b>Shields</b><br>This lists the largest shield the monster may use. A Monster may always choose to use a shield smaller than the type listed. If no shield types are listed, the Monster may not use any shields.<br><br><b>Weapons</b><br>This lists the specific categories of weapons the monster may use. If a number of weapons is specified, the monster may only carry up to that many at a time. For example, a monster with Light Thrown (4) may only carry four Light Thrown at a time.<br><br><b>Abilities</b><br><br>This is a list of the various Abilities the Monster has access to.<br><br><b>Note:</b> This may contain reminders about unusual interactions, or limitations placed upon the Monster.<br><br><b>Homebrew Note: </b>These tips and guidelines describe how a monster entry could be altered to suit different scenarios or represent a similar monster. These represent suggestions - feel free to be creative!<br><br><b>Note: </b>See Blank Monster Cards for empty cards that you can fill out to design your own monsters.",
+    "key": "monsterformat",
+    "intro": true
+   }
+  ],
+  "Monster Design Guidelines": [
+   {
+    "title": "Monster Design Guidelines",
+    "text": "Designing a monster is as simple as writing down their allowed equipment, a list of abilities, and the garb that represents it. This section is intended to give you some direction as you bring your own creations to life.",
+    "key": "monsterdesignguidelines",
+    "intro": true
+   },
+   {
+    "title": "Modifying Existing Monsters",
+    "text": "The monsters of the Dor Un Avathar XI are designed for a broad variety of scenarios, but they might not be ideal for your scenario. A scenario designer can modify monsters in any way to suit their scenario. A player may also request to play a monster with alterations, if they have permission from the game runner or scenario designer. Some monsters have Homebrew Notes to provide suggestions on how you might adjust a monster in different ways.",
+    "key": "modifyingexistingmonsters"
+   },
+   {
+    "title": "Keep It Simple",
+    "text": "The vast majority of players are mostly familiar with the abilities and classes found in the Rules of Play. While many Monster abilities are straightforward to explain, introducing too many unfamiliar abilities to a scenario can confuse people, especially in full class battlegames where monsters are less common.<br><br>A monster designed for battlegames should use mostly standard mechanics, or only one or two easy-to-explain Monster Abilities. On the other hand, if you are running a scenario where players will receive an explanation of the encounter before entering, you can more readily use unusual abilities such as Instant or Monstrous Resistance, or even completely custom effects.",
+    "key": "keepitsimple"
+   },
+   {
+    "title": "Keep It Interactive",
+    "text": "While monsters may require some creativity to defeat, avoid placing entirely impossible obstacles in front of your players. A group of spellcasters may struggle with a monster with Enlightened Soul and Ancestral Armor, but they may win out in the end through creative use of abilities to wear that monster down. On the other hand, they may never defeat a monster that is totally unaffected by Magic.<br><br>If your players aren’t able to defeat a monster, you may need to provide them an alternate means to progress in the scenario - even if the solution is to just run from the monster as fast as they can!",
+    "key": "keepitinteractive"
+   },
+   {
+    "title": "Keep It Balanced",
+    "text": "A custom monster should be given a designation: Advanced, Scenario, or Legendary. (Tier 2, Tier 3, or Tier 4.) This will give other people an indication of the power level of the Monster and its intended use.<br><br><b>Advanced Monsters:</b><br><br>Class battlegames are usually balanced by splitting equal numbers of players into teams. A monster meant for class battlegames should therefore be approximately equal in power to a player of a standard class. Game designers often design battlegames without consideration for abilities like Flying or Aquatic. Depending on the scenario, a monster with these abilities might not be accepted.<br><br><b>Scenario Monsters:</b><br><br>When designing a quest or scenario, one often needs powerful monsters to challenge the players. Strong monsters sometimes have to be able to engage several players at a time without being overwhelmed. They might have a lot of armor, resistances, or abilities that allow them to escape and re-engage again without being surrounded.<br><br>Other situations call for weaker monsters to keep the players engaged and on their toes without necessarily posing a mortal threat. Some monsters are meant to die a lot, and that’s okay! Weaker monsters with Sheer Numbers or a quick Respawn can be a very useful tool.<br><br><b>Legendary Monsters:</b><br><br>These powerful creatures are often the focus of the entire scenario or quest, so it’s important to make sure that the people portraying them know and understand the monster. It can be tempting to give them a long list of abilities to emphasize their power, but this can be daunting for some volunteers. A monster that is very good at a few things will often be more effective than a monster that can do a little bit of everything. To further avoid these monsters being totally overwhelmed by a larger number of enemies, you may need to give them some allies or break the encounter into “stages” where the monsters have a chance to compose themselves before facing the players again.",
+    "key": "keepitbalanced"
+   }
+  ],
+  "Terrain Types": [
+   {
+    "title": "Terrain Types",
+    "text": "Terrain types refer to areas in a scenario that are typically marked off and have some sort of effect on players or monsters who enter them. This is a small sampling of what is possible - a scenario designer is free to alter or supplement these with whatever the scenario requires.",
+    "key": "terraintypes",
+    "intro": true
+   },
+   {
+    "title": "Anti-Magic Zone",
+    "text": "Enchantments on players that enter this area are instantly removed. Players are Suppressed while within the zone. Magic Items cease to function within the zone, except as their non-magical equivalent. (The Shield of the Chosen would still function as a shield, for example, but it could be destroyed.)",
+    "key": "antimagiczone"
+   },
+   {
+    "title": "Cursed Ground",
+    "text": "These zones of negative energy cause players to gain the Cursed state when they enter. This is not removed when the player leaves the area.",
+    "key": "cursedground"
+   },
+   {
+    "title": "Fortifications",
+    "text": "When physical props are not available, sometimes they are abstracted with terrain. For example:<br><br><b>Waist-High Walls</b> - Players in this terrain are unaffected by weapons, arrows, or magic balls that strike their legs from outside of the terrain.<br><br><b>Towers</b> - Players in towers are completely unaffected by projectiles, arrows, and magic balls that strike them from outside of the terrain.",
+    "key": "fortifications"
+   },
+   {
+    "title": "Lava",
+    "text": "Players that enter this area instantly die unless they are immune to Flame. All carried equipment is similarly destroyed unless it is itself immune to Flame. (Such as by the Flame Blade enchantment.) Also consider <b>Fire Wire</b> - lines of flagging tape, twine, or similar that will impart the effect of Lava on anyone who touches them.",
+    "key": "lava"
+   },
+   {
+    "title": "Stench",
+    "text": "Players must use one hand to cover their nose and mouth at all times. Players who remove their hand in the area are affected as per Lost.",
+    "key": "stench"
+   },
+   {
+    "title": "Rough Terrain",
+    "text": "This might represent thick brush, poor footing, or otherwise difficult terrain. Players in rough terrain are Slow.",
+    "key": "roughterrain"
+   },
+   {
+    "title": "Water",
+    "text": "As one of the most common terrain types, there are many different variations of the Water terrain that are used in different scenarios.<br><br><b>Deep Water</b> - Players in deep water are Slow, and wounded players immediately die.<br><br><b>Swampy Water</b> - Players in swampy water are Slow. (They must move at a walking pace.)<br><br><b>Swift Water</b> - Players in swift water are affected as per Lost. Sometimes, a scenario designer may have the player move towards the bank of the water rather than their base.",
+    "key": "water"
+   },
+   {
+    "title": "Webs",
+    "text": "Players who enter the marked area are Stopped for 10 seconds. Afterwards, they may continue at a walking pace until they leave the marked area. Consider marking threads of a web with string and having players only Stop if they brush one.",
+    "key": "webs"
+   }
+  ],
+  "Scenario Mechanics": [
+   {
+    "title": "Scenario Mechanics",
+    "text": "Sometimes, quests or scenarios may introduce unique or unusual mechanics in order to challenge the players, or add a twist to a familiar game. This is a brief selection of widespread or well-known custom mechanics to help inspire your own creations.",
+    "key": "scenariomechanics",
+    "intro": true
+   },
+   {
+    "title": "Custom States",
+    "text": "These States might apply while a player is within an area, while they are touching a particular game item, or be imparted directly by a quest character for some duration.",
+    "key": "customstates",
+    "group": "Custom States",
+    "intro": true
+   },
+   {
+    "title": "Volatile",
+    "text": "A Volatile player will die if they or any equipment they are carrying are struck by the Strike-Legal portion of a weapon or arrows, or if they are struck by an active Magic Ball. All such hits against the player are Phasing, and the player may not use any on-death abilities such as True Grit or Sheer Numbers. Verbal abilities affect a Volatile player as normal.",
+    "key": "volatile",
+    "group": "Custom States"
+   },
+   {
+    "title": "Negated",
+    "text": "A Negated player’s enchantments are dormant for the duration of the effect and cease to function. They are not removed - they will affect the player again when they are no longer Negated, and still count toward the bearer’s enchantment limit, if applicable.",
+    "key": "negated",
+    "group": "Custom States"
+   },
+   {
+    "title": "Game Items",
+    "text": "These are some common tools that scenario designers utilize in their games. This is not an exhaustive list, and your group might use something different from what’s listed here.",
+    "key": "gameitems",
+    "group": "Game Items",
+    "intro": true
+   },
+   {
+    "title": "Capture Point",
+    "text": "A Capture Point is a location that different factions might be fighting for control of. (Often represented with a set of color-coded flags or cones.) To gain control of a capture point, touch the point with an empty hand and count “Capturing 1”, “Capturing 2”, etc through “Capturing 10”. A game designer might use a different capture count.",
+    "key": "capturepoint",
+    "group": "Game Items"
+   },
+   {
+    "title": "Flag",
+    "text": "A Flag is a simple game item that requires an empty hand to carry. A game designer may require that the bearer move as if Slow.",
+    "key": "flag",
+    "group": "Game Items"
+   },
+   {
+    "title": "Heavy Object",
+    "text": "A Heavy Object is a game item that requires a lot of effort to move. Most commonly, it requires a player to have two empty hands and move at a walking pace, as if Slow. A Very Heavy Object might require four or even more empty hands to move.",
+    "key": "heavyobject",
+    "group": "Game Items"
+   },
+   {
+    "title": "Custom Magic Balls",
+    "text": "For a particular scenario, you might represent custom effects with a Magic Ball. Typically, this will need to be of a color not easily confused with those found in the Rules of Play, such as metallic gold or silver. For example, you might have a player standing at the top of a hill, trying to hit questers with silver “wind balls”, an engulfing Magic Ball that affects the target as per Shove. Using a consistent material component for this effect helps participants understand the scenario mechanic.",
+    "key": "custommagicballs",
+    "group": "Game Items"
+   }
+  ],
+  "Magic Items": [
+   {
+    "title": "Magic Items",
+    "text": "Magic Items are a frequent component of quests and scenarios, and come in immeasurable variety. The Rules of Play contain a number of examples of these, as well as rules governing their use. As a reminder, a player may only use Magic Items in a game or scenario with permission from the organizer.",
+    "key": "magicitems",
+    "intro": true
+   },
+   {
+    "title": "Trinkets",
+    "text": "The most basic type of magic item, Trinkets typically confer only a minor boon, or are very limited in use. For single-use items, consider using Potions for Self-range spells, and Scrolls for spells that can be cast at Touch or Other range. Here are a few examples of other types of Trinket:",
+    "key": "trinkets",
+    "group": "Trinkets",
+    "intro": true
+   },
+   {
+    "title": "Werewolf Fang",
+    "text": "Use: 1/Refresh<br>R: Self<br>I: “By this fang” + the Lycanthropy Incantation<br>M: An oversized wolf tooth on a cord or chain.<br>E: Player casts Lycanthropy (m). During the week of the full moon, the Range changes to Touch, and the item may be used an additional time each Refresh.",
+    "key": "werewolffang",
+    "group": "Trinkets"
+   },
+   {
+    "title": "Spooky Doll",
+    "text": "Use: 1/Refresh<br>I: “By this doll” + the Terror Incantation<br>M: A raggedy doll<br>E: Target player is affected as per Terror as if the doll were the caster. After casting, the doll may be thrown and moved.",
+    "key": "spookydoll",
+    "group": "Trinkets"
+   },
+   {
+    "title": "Talismans",
+    "text": "These items of middling power will have an impact on any game they are in, but should be acceptable for use in most battlegames featuring at least a dozen players or so. They might have constant effects. There may be quite a few Talismans on a given field, so it’s important to make sure that they’re relatively easy to explain.",
+    "key": "talismans",
+    "group": "Talismans",
+    "intro": true
+   },
+   {
+    "title": "Forge Mittens",
+    "text": "Use: Always on while worn on the hands<br>M: A pair of brown or red leather gauntlets or padded mitts.<br>E: Player may wield weapons that are affected by Heat Weapon. While doing so, their wielded melee weapons have the Shield Crushing and Armor Breaking special effects.",
+    "key": "forgemittens",
+    "group": "Talismans"
+   },
+   {
+    "title": "The Accursed Blade",
+    "text": "Use: Always on while carried<br>M: A Long weapon with a black cover and green decorations. Must have a red Enchantment strip tied to it.<br>E: Player gains Brutal Strike 1/Life Charge x5 (ex) (Ambulant).",
+    "key": "theaccursedblade",
+    "group": "Talismans"
+   },
+   {
+    "title": "Artifacts",
+    "text": "Particularly powerful relics are known as Artifacts. They are often the subject of quests, and there might only be a handful active in a kingdom at any given time. Artifacts tend to have powerful abilities that must be accounted for while balancing teams. Because there are fewer of them, it can be somewhat easier to incorporate and explain more advanced or complex mechanics - but it’s certainly possible to overdo it!",
+    "key": "artifacts",
+    "group": "Artifacts",
+    "intro": true
+   },
+   {
+    "title": "Ring of Power",
+    "text": "Use: Always on while carried<br>M: A ring bearing arcane script or runes<br>E: Player is Resistant to the first Wound they would suffer from each other player during each life.",
+    "key": "ringofpower",
+    "group": "Artifacts"
+   },
+   {
+    "title": "Horn of Resurrection",
+    "text": "Use: 1/Refresh<br>R: Self<br>I: Sounding the horn<br>M: A horn that can make a noise audible to 20’<br>E: All dead allies within 20’ may return to their base and immediately Respawn upon arrival.",
+    "key": "hornofresurrection",
+    "group": "Artifacts"
+   },
+   {
+    "title": "Dagger of Infinite Penetration",
+    "text": "Use: Always on<br>M: A Heavy Thrown weapon shaped like a Dagger<br>E: This Thrown Weapon is Shield Destroying, Phasing, and ignores armor.<br><b>Note</b>: While most projectiles that impart Special Effects do not require announcement of their Special Effects, the bearer of the Dagger of Infinite Penetration should announce “Shield Destroying”, “Phasing”, or “ignores armor” as appropriate.",
+    "key": "daggerofinfinitepenetration",
+    "group": "Artifacts"
+   }
+  ]
+ }
+}

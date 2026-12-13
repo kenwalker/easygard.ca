@@ -1,0 +1,64 @@
+<% @loaded = 'false' %>
+<div data-role="page" class="jqm-demos jqm-home" id="monster-book">
+
+<%= erb :'sections/updated' %>
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+<% @loaded = 'true' %>
+
+	<div role="main" class="ui-content">
+            <ul data-role="listview" data-inset="true" data-icon="false">
+               <li data-role="list-divider">Dor Un Avathar <%= @book.version %></li>
+               <% @book.chapters.each do |name, entries| %>
+               <li><a href="#<%= name.downcase.gsub(/[^a-z0-9]/, '') %>"><%= name %></a></li>
+               <% end %>
+            </ul>
+	</div><!-- /content -->
+
+</div><!-- /page -->
+
+<% @book.chapters.each do |name, entries| %>
+<% chapterKey = name.downcase.gsub(/[^a-z0-9]/, '') %>
+<div data-role="page" class="jqm-demos jqm-home" id="<%= chapterKey %>" data-url="<%= chapterKey %>">
+
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+
+         <div role="main" class="ui-content">
+            <h3 class="ui-bar ui-bar-a ui-corner-all"><%= name %></h3>
+            <% prevGroup = nil %>
+            <% entries.each do |e| %>
+               <% if e['group'] && e['group'] != prevGroup %>
+                  <% prevGroup = e['group'] %>
+                  <h3 class="ui-bar ui-bar-a ui-corner-all"><%= e['group'] %></h3>
+               <% end %>
+               <% item = @book.items[e['key']] %>
+               <% if e['intro'] %>
+               <div class="ui-body ui-body-a ui-corner-all" id="<%= e['key'] %>"><p><%= e['text'] %></p></div>
+               <% elsif item %>
+               <div class="ui-body ui-body-a ui-corner-all" id="<%= e['key'] %>">
+                  <p><b><%= item['name'] %></b> &middot; <%= item['t'] %></p>
+                  <p>
+                     <% if item['use'] %><b>Use:</b> <%= item['use'] %><br><% end %>
+                     <% if item['r'] %><b>Range:</b> <%= item['r'] %><br><% end %>
+                     <% if item['i'] %><b>Incant:</b> <%= item['i'] %><br><% end %>
+                     <% if item['m'] %><b>Materials:</b> <%= item['m'] %><br><% end %>
+                     <% if item['e'] %><b>Effect:</b> <%= item['e'] %><br><% end %>
+                     <% if item['l'] %><b>Limitations:</b> <%= item['l'] %><br><% end %>
+                     <% if item['n'] %><b>Notes:</b> <%= item['n'] %><br><% end %>
+                  </p>
+               </div>
+               <% else %>
+               <div data-role="collapsible" data-inset="true" id="<%= e['key'] %>">
+                  <h4><%= e['title'] %></h4>
+                  <p><%= e['text'] %></p>
+               </div>
+               <% end %>
+            <% end %>
+         </div>
+         <!-- /content -->
+
+</div><!-- /page -->
+<% end %>
