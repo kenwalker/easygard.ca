@@ -16,7 +16,8 @@
             <% t['templates'].each do |tpl| %>
             <h3 class="ui-bar ui-bar-a ui-corner-all"><%= tpl['monster'] %><% if tpl['footnote'] && tpl['footnote'] != '' %><sup><%= tpl['footnote'] %></sup><% end %></h3>
             <div class="ui-body ui-body-a ui-corner-all">
-               <p><%= tpl['benefit'] %></p>
+               <% norm = ->(t) { t.to_s.gsub(/[^a-z0-9]/i, '').downcase } %>
+               <% if tpl['grants'].empty? || norm.call(tpl['benefit']) != norm.call(tpl['grants'].map { |g| g['text'] }.join) %><p><%= tpl['benefit'] %></p><% end %>
                <ul data-role="listview" data-inset="true" data-icon="false">
                <% tpl['grants'].each do |g| %>
                   <% if g['href'] %>
