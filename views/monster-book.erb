@@ -28,6 +28,11 @@
 
          <div role="main" class="ui-content">
             <h3 class="ui-bar ui-bar-a ui-corner-all"><%= name %></h3>
+            <% if name == 'Magic Items' %>
+            <ul data-role="listview" data-inset="true" data-icon="carat-r">
+               <li><a href="/magicitems/" data-ajax="false">Rules of Play: Magic Items</a></li>
+            </ul>
+            <% end %>
             <% prevGroup = nil %>
             <% entries.each do |e| %>
                <% if e['group'] && e['group'] != prevGroup %>

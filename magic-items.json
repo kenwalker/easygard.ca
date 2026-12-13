@@ -1,0 +1,451 @@
+{
+ "printing": "V8.08.1 \"Spongy\" (build V8.08.1.261201.2159)",
+ "entries": [
+  {
+   "title": "Magic Items",
+   "text": "Relics imbued with magic are a common part of Amtgard. Magic Items may be acquired in a variety of ways. Some common examples are quests, themed battlegames, rewards for doing work for the group, or as part of a reign-long campaign.",
+   "key": "magicitems",
+   "intro": true
+  },
+  {
+   "title": "Magic Item Rules",
+   "text": "<ol><li>Magic Items, or Relics, fall into one of three categories:<ol type='a'><li>Trinkets: Minor items suitable for use in most battlegames.</li><li>Talismans: Items of meaningful power that may not be suitable for all battlegames.</li><li>Artifacts: Items of substantial power that should be carefully considered before being allowed in battlegames. Artifacts are typically unique within a kingdom, with only one of a given artifact in play at any time.</li></ol></li><li>Magic Items are awarded at the discretion of the group officers, and ownership of those items resets at the beginning of each Monarch’s reign.<ol type='a'><li>Magic Items may not be transferred, lent, or traded to another player without the permission of the monarch who awarded them and the reeve of the battlegame.</li><li>Magic Items only function at the group level they were awarded. A player who receives a Magic Item at the park level may only use it at that park, but a player who receives a Magic Item at the kingdom level may use it at any park in that kingdom.</li><li>Magic Items may not be used at interkingdom events unless allowed by the host kingdom.</li></ol></li><li>Magic Items typically have a material component requirement, such as a particular sword, scroll, or bracelet.<ol type='a'><li>These components must be present in order for the Magic Item to be used and must be verified by the reeve prior to the start of the battlegame.</li><li>Identical material component requirements may all be served by the same physical object. You do not need a unique bottle for each potion.</li><li>Magic Items with a Material Component that may be destroyed - such as a sword - cease to function in all ways while destroyed.</li></ol></li><li>All Magic Items require the player to carry a copy of the write-up in order to function.</li><li>Uses of abilities granted by a Magic Item are tracked separately from a player's own abilities, and are recharged separately.<ol type='a'><li>Magic Items with only one use are expended after that use, and may never be used again.</li></ol></li></ol>",
+   "key": "magicitemrules"
+  },
+  {
+   "title": "Battlegaming With Magic Items",
+   "text": "Here are some basic guidelines for how to use Magic Items in battlegames.<ol><li>The reeve for the game always has final say over the use or behavior of Magic Items in a battlegame, including adjusting these guidelines. Reeves are always encouraged to consider game balance when determining what Magic Items are allowed in the game.</li><li>A player may only use a limited number of Magic Items in a battlegame at one time, including:<ol type='a'><li>Three Trinkets in any game.</li><li>Two Talismans in games with 15+ people.</li><li>One Artifact in games with 30+ people.</li></ol></li></ol>",
+   "key": "battlegamingwithmagicitems"
+  },
+  {
+   "title": "Potion of Barkskin",
+   "text": "Use: One Use<br>R: Self<br>I: “I drink a potion of barkskin”<br>M: A bottle measuring at least two cubic inches<br>E: Player casts <a href=\"/spells/b#barkskin\" data-ajax=\"false\">Barkskin</a> (m).",
+   "key": "potionofbarkskin",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Potion of Refreshment",
+   "text": "Use: One Use<br>R: Self<br>I: “I drink a potion of refreshment”<br>M: A bottle measuring at least two cubic inches<br>E: Player casts <a href=\"/spells/c#confidence\" data-ajax=\"false\">Confidence</a> (m).",
+   "key": "potionofrefreshment",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Potion of Healing",
+   "text": "Use: One Use<br>R: Self<br>I: “I drink a potion of healing”<br>M: A bottle measuring at least two cubic inches<br>E: Player casts <a href=\"/spells/h#heal\" data-ajax=\"false\">Heal</a> (self).",
+   "key": "potionofhealing",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Potion of True Death",
+   "text": "Use: One Use<br>R: Self<br>I: “I drink a potion of true death”<br>M: A bottle measuring at least two cubic inches<br>E: Player may not be the target of <a href=\"/spells/r#raisedead\" data-ajax=\"false\">Raise Dead</a>, <a href=\"/spells/s#steallifeessence\" data-ajax=\"false\">Steal Life Essence</a>, <a href=\"/spells/u#undeadminion\" data-ajax=\"false\">Undead Minion</a>, or <a href=\"/spells/v#vampirism\" data-ajax=\"false\">Vampirism</a> for the duration of the game.<br>N: This effect is not removed by <a href=\"/spells/r#release\" data-ajax=\"false\">Release</a>, <a href=\"/spells/g#greaterrelease\" data-ajax=\"false\">Greater Release</a>, or Respawn.",
+   "key": "potionoftruedeath",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Scroll of Adaptive Blessing",
+   "text": "Use: One Use<br>R: Self<br>I: “I read from a scroll of adaptive blessing”<br>M: A scroll measuring at least fifteen square inches<br>E: Player casts <a href=\"/spells/a#adaptiveblessing\" data-ajax=\"false\">Adaptive Blessing</a> (m).",
+   "key": "scrollofadaptiveblessing",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Scroll of Ambulant",
+   "text": "Use: One Use<br>R: Self<br>I: “I read from a scroll of ambulant”<br>M: A scroll measuring at least fifteen square inches<br>E: Player's next magic is affected as per <a href=\"/spells/a#ambulant\" data-ajax=\"false\">Ambulant</a>.<br>L: May only be used by Magic Users.",
+   "key": "scrollofambulant",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Scroll of Blessing Against Wounds",
+   "text": "Use: One Use<br>R: Self<br>I: “I read from a scroll of blessing against wounds”<br>M: A scroll measuring at least fifteen square inches<br>E: Player casts <a href=\"/spells/b#blessingagainstwounds\" data-ajax=\"false\">Blessing Against Wounds</a> (m).",
+   "key": "scrollofblessingagainstwounds",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Scroll of Extension",
+   "text": "Use: One Use<br>R: Self<br>I: “I read from a scroll of extension”<br>M: A scroll measuring at least fifteen square inches<br>E: Player's next magic is affected as per <a href=\"/spells/e#extension\" data-ajax=\"false\">Extension</a>.<br>L: May only be used by Magic Users.",
+   "key": "scrollofextension",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Scroll of Harden",
+   "text": "Use: One Use<br>R: Self<br>I: “I read from a scroll of harden”<br>M: A scroll measuring at least fifteen square inches<br>E: Player casts <a href=\"/spells/h#harden\" data-ajax=\"false\">Harden</a> (m).",
+   "key": "scrollofharden",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Scroll of Mend",
+   "text": "Use: One Use<br>R: Self<br>I: “I read from a scroll of mend”<br>M: A scroll measuring at least fifteen square inches<br>E: Player casts <a href=\"/spells/m#mend\" data-ajax=\"false\">Mend</a> (m).",
+   "key": "scrollofmend",
+   "group": "Trinkets"
+  },
+  {
+   "title": "Amulet of Force",
+   "text": "Use: 1/Game<br>R: Self<br>I: “By my amulet” + Force Barrier Incant<br>M: Pendant or amulet measuring at least one square inch which must be worn around the neck.<br>E: Player casts <a href=\"/spells/f#forcebarrier\" data-ajax=\"false\">Force Barrier</a> (m).",
+   "key": "amuletofforce",
+   "group": "Talismans"
+  },
+  {
+   "title": "Amulet of Teleport",
+   "text": "Use: 1/Game<br>R: Self<br>I: “By my amulet” + Teleport Incant<br>M: Pendant or amulet measuring at least one square inch which must be worn around the neck.<br>E: Player casts <a href=\"/spells/t#teleport\" data-ajax=\"false\">Teleport</a> (m).",
+   "key": "amuletofteleport",
+   "group": "Talismans"
+  },
+  {
+   "title": "Amulet of Tracking",
+   "text": "Use: 1/Game<br>R: 20'<br>I: “By my amulet” + Tracking Incant<br>M: Pendant or amulet measuring at least one square inch which must be worn around the neck.<br>E: Player casts <a href=\"/spells/t#tracking\" data-ajax=\"false\">Tracking</a> (ex).",
+   "key": "amuletoftracking",
+   "group": "Talismans"
+  },
+  {
+   "title": "Amulet of Shadows",
+   "text": "Use: 1/Game<br>R: Self<br>I: “By my amulet” + Shadow Step Incant<br>M: Pendant or amulet measuring at least one square inch which must be worn around the neck.<br>E: Player casts <a href=\"/spells/s#shadowstep\" data-ajax=\"false\">Shadow Step</a> (ex).",
+   "key": "amuletofshadows",
+   "group": "Talismans"
+  },
+  {
+   "title": "Bracelet of Anti-Magic",
+   "text": "Use: 1/Game<br>R: Self<br>I: “I draw upon the power of my bracelet of anti-magic”<br>M: Bracelet measuring at least 1” wide worn around the wrist. Must be made of leather or metal and may not be red, yellow, or white.<br>E: Player casts <a href=\"/spells/p#protectionfrommagic\" data-ajax=\"false\">Protection From Magic</a> (m).",
+   "key": "braceletofantimagic",
+   "group": "Talismans"
+  },
+  {
+   "title": "Bracelet of Solidity",
+   "text": "Use: Always on while worn<br>M: Bracelet measuring at least 1” wide worn around the wrist. Must be made of leather or metal and may not be red, yellow, or white.<br>E: Further Effects which make the player Insubstantial, including effects initiated by the player or beneficial effects, fail as per <a href=\"/spells/p#planargrounding\" data-ajax=\"false\">Planar Grounding</a>. Bearer must declare “Immune to insubstantial” when this effect is triggered.",
+   "key": "braceletofsolidity",
+   "group": "Talismans"
+  },
+  {
+   "title": "Bracelet of Stoneskin",
+   "text": "Use: 1/Game<br>R: Self<br>I: “I draw upon the power of my bracelet of stoneskin”<br>M: Bracelet measuring at least 1\" wide worn around the wrist. Must be made of leather or metal and may not be red, yellow, or white.<br>E: Player casts <a href=\"/spells/s#stoneskin\" data-ajax=\"false\">Stoneskin</a> (m).",
+   "key": "braceletofstoneskin",
+   "group": "Talismans"
+  },
+  {
+   "title": "Wand of Healing",
+   "text": "Use: 2/Game<br>R: Touch<br>I: “My wand heals thee”<br>M: Rigid wand measuring at least 6” long and at least 0.5” in diameter.<br>E: Player casts <a href=\"/spells/g#greaterheal\" data-ajax=\"false\">Greater Heal</a> (m).",
+   "key": "wandofhealing",
+   "group": "Talismans"
+  },
+  {
+   "title": "Wand of Mending",
+   "text": "Use: 2/Game<br>R: Touch<br>I: “My wand makes this item whole”<br>M: Rigid wand measuring at least 6” long and at least 0.5” in diameter.<br>E: Player casts <a href=\"/spells/g#greatermend\" data-ajax=\"false\">Greater Mend</a> (m).",
+   "key": "wandofmending",
+   "group": "Talismans"
+  },
+  {
+   "title": "Wand of Release",
+   "text": "Use: 2/Game<br>R: Touch<br>I: “My wand releases thee”<br>M: Rigid wand measuring at least 6” long and at least 0.5” in diameter.<br>E: Player casts <a href=\"/spells/g#greaterrelease\" data-ajax=\"false\">Greater Release</a> (m).",
+   "key": "wandofrelease",
+   "group": "Talismans"
+  },
+  {
+   "title": "Andalsa's Lament",
+   "text": "Use: Always on while worn<br>M: A helmet worn upon the head which qualifies for the helm armor modifier. Must have a white Enchantment strip tied to it.<br>E: Bearer is affected as per <a href=\"/spells/h#hardenarmor\" data-ajax=\"false\">Harden Armor</a>.",
+   "key": "andalsaslament",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Ankh of Ran",
+   "text": "Use: Always on while worn<br>M: A white ankh measuring at least twenty-five square inches prominently displayed on garb/equipment, or worn as an amulet.<br>E: Bearer gains <a href=\"/spells/t#terror\" data-ajax=\"false\">Terror</a> Unlimited (ex). Terror may only be cast on players bearing <a href=\"/spells/u#undeadminion\" data-ajax=\"false\">Undead Minion</a>, <a href=\"/spells/v#vampirism\" data-ajax=\"false\">Vampirism</a>, or <a href=\"/spells/v#voidtouched\" data-ajax=\"false\">Void Touched</a> and will affect those players regardless of immunities.",
+   "key": "ankhofran",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Cloak of Enigmas",
+   "text": "Use: Always on while worn<br>M: A black cloak that covers from the shoulders to the back of the knees.<br>E: Doubles the bearers normal use of <a href=\"/spells/s#shadowstep\" data-ajax=\"false\">Shadow Step</a>, <a href=\"/spells/t#teleport\" data-ajax=\"false\">Teleport</a>, and <a href=\"/spells/b#blink\" data-ajax=\"false\">Blink</a>.<br>L: May only be used by Assassin or Scout.",
+   "key": "cloakofenigmas",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Homestone",
+   "text": "Use: Always on while carried<br>I: As per Greater Mend<br>M: A highly polished stone sphere at least 1” in diameter.<br>E: Bearer gains <a href=\"/spells/g#greatermend\" data-ajax=\"false\">Greater Mend</a> 1/Life Charge x3 (m).",
+   "key": "homestone",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Michael's Hammer",
+   "text": "Use: Always on while carried<br>M: A Short weapon with a yellow cover or lightning decorations. Must have a red Enchantment strip tied to it. Must have at least 6” of Heavy Padding and be shaped like a hammer.<br>E: This weapon is Armor Destroying and Shield Destroying.",
+   "key": "michaelshammer",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Nuntius Staff",
+   "text": "Use: Always on<br>M: A double ended great weapon no longer than 6' or a Magic Staff.<br>E: May be used by any Magic User at no cost to magic points. Grants an additional two magic points at the user's highest level. Magic points gained are not removed regardless of what happens to the staff.<br>L: May only be used by Magic Users.",
+   "key": "nuntiusstaff",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Phase Blade",
+   "text": "Use: Always on while carried<br>M: A Short weapon with a gray cover or force themed decorations. Must have a red and a yellow Enchantment strip tied to it.<br>E: This weapon is Phasing.",
+   "key": "phaseblade",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Shield of the Chosen",
+   "text": "Use: Always on<br>M: A medium shield with a black cover featuring a white device. Must have a white Enchantment strip tied to it.<br>E: Shield is completely indestructible, including against other Magical Items. Engulfing effects striking the shield are nullified and ignored while it is wielded.",
+   "key": "shieldofthechosen",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Sword of Flame",
+   "text": "Use: Always on while carried<br>M: A Short weapon with an orange cover or flame decorations. Must have a red and a white Enchantment strip tied to it.<br>E: The bearer and this weapon are Immune to Flame. This weapon is Armor Breaking and Shield Crushing.",
+   "key": "swordofflame",
+   "group": "Artifacts"
+  },
+  {
+   "title": "Creating New Magic Items",
+   "text": "For themed reigns, special battlegames, or just for fun local group officers may want to create their own Magic Items. Here are a few guidelines to follow when doing so.<ol><li>Keep it simple. It should never take more than a couple of sentences to completely describe what an item does.</li><li>Re-use existing mechanics. Avoid creating new mechanics for use in items.</li><li>The item should not be an automatic “I Win” button. Items should be about giving more options and small advantages to augment a players existing skills. Items should never be more powerful than the players themselves.</li><li>Non-standard magic items should go away at the beginning of every reign.</li></ol>",
+   "key": "creatingnewmagicitems",
+   "group": "Creating New Magic Items",
+   "intro": true
+  }
+ ],
+ "items": {
+  "potionofbarkskin": {
+   "name": "Potion of Barkskin",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I drink a potion of barkskin”",
+   "m": "A bottle measuring at least two cubic inches",
+   "e": "Player casts <a href=\"/spells/b#barkskin\" data-ajax=\"false\">Barkskin</a> (m)."
+  },
+  "potionofrefreshment": {
+   "name": "Potion of Refreshment",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I drink a potion of refreshment”",
+   "m": "A bottle measuring at least two cubic inches",
+   "e": "Player casts <a href=\"/spells/c#confidence\" data-ajax=\"false\">Confidence</a> (m)."
+  },
+  "potionofhealing": {
+   "name": "Potion of Healing",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I drink a potion of healing”",
+   "m": "A bottle measuring at least two cubic inches",
+   "e": "Player casts <a href=\"/spells/h#heal\" data-ajax=\"false\">Heal</a> (self)."
+  },
+  "potionoftruedeath": {
+   "name": "Potion of True Death",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I drink a potion of true death”",
+   "m": "A bottle measuring at least two cubic inches",
+   "e": "Player may not be the target of <a href=\"/spells/r#raisedead\" data-ajax=\"false\">Raise Dead</a>, <a href=\"/spells/s#steallifeessence\" data-ajax=\"false\">Steal Life Essence</a>, <a href=\"/spells/u#undeadminion\" data-ajax=\"false\">Undead Minion</a>, or <a href=\"/spells/v#vampirism\" data-ajax=\"false\">Vampirism</a> for the duration of the game.",
+   "n": "This effect is not removed by <a href=\"/spells/r#release\" data-ajax=\"false\">Release</a>, <a href=\"/spells/g#greaterrelease\" data-ajax=\"false\">Greater Release</a>, or Respawn."
+  },
+  "scrollofadaptiveblessing": {
+   "name": "Scroll of Adaptive Blessing",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I read from a scroll of adaptive blessing”",
+   "m": "A scroll measuring at least fifteen square inches",
+   "e": "Player casts <a href=\"/spells/a#adaptiveblessing\" data-ajax=\"false\">Adaptive Blessing</a> (m)."
+  },
+  "scrollofambulant": {
+   "name": "Scroll of Ambulant",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I read from a scroll of ambulant”",
+   "m": "A scroll measuring at least fifteen square inches",
+   "e": "Player's next magic is affected as per <a href=\"/spells/a#ambulant\" data-ajax=\"false\">Ambulant</a>.",
+   "l": "May only be used by Magic Users."
+  },
+  "scrollofblessingagainstwounds": {
+   "name": "Scroll of Blessing Against Wounds",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I read from a scroll of blessing against wounds”",
+   "m": "A scroll measuring at least fifteen square inches",
+   "e": "Player casts <a href=\"/spells/b#blessingagainstwounds\" data-ajax=\"false\">Blessing Against Wounds</a> (m)."
+  },
+  "scrollofextension": {
+   "name": "Scroll of Extension",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I read from a scroll of extension”",
+   "m": "A scroll measuring at least fifteen square inches",
+   "e": "Player's next magic is affected as per <a href=\"/spells/e#extension\" data-ajax=\"false\">Extension</a>.",
+   "l": "May only be used by Magic Users."
+  },
+  "scrollofharden": {
+   "name": "Scroll of Harden",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I read from a scroll of harden”",
+   "m": "A scroll measuring at least fifteen square inches",
+   "e": "Player casts <a href=\"/spells/h#harden\" data-ajax=\"false\">Harden</a> (m)."
+  },
+  "scrollofmend": {
+   "name": "Scroll of Mend",
+   "t": "Trinket",
+   "r": "Self",
+   "use": "One Use",
+   "i": "“I read from a scroll of mend”",
+   "m": "A scroll measuring at least fifteen square inches",
+   "e": "Player casts <a href=\"/spells/m#mend\" data-ajax=\"false\">Mend</a> (m)."
+  },
+  "amuletofforce": {
+   "name": "Amulet of Force",
+   "t": "Talisman",
+   "r": "Self",
+   "use": "1/Game",
+   "i": "“By my amulet” + Force Barrier Incant",
+   "m": "Pendant or amulet measuring at least one square inch which must be worn around the neck.",
+   "e": "Player casts <a href=\"/spells/f#forcebarrier\" data-ajax=\"false\">Force Barrier</a> (m)."
+  },
+  "amuletofteleport": {
+   "name": "Amulet of Teleport",
+   "t": "Talisman",
+   "r": "Self",
+   "use": "1/Game",
+   "i": "“By my amulet” + Teleport Incant",
+   "m": "Pendant or amulet measuring at least one square inch which must be worn around the neck.",
+   "e": "Player casts <a href=\"/spells/t#teleport\" data-ajax=\"false\">Teleport</a> (m)."
+  },
+  "amuletoftracking": {
+   "name": "Amulet of Tracking",
+   "t": "Talisman",
+   "r": "20'",
+   "use": "1/Game",
+   "i": "“By my amulet” + Tracking Incant",
+   "m": "Pendant or amulet measuring at least one square inch which must be worn around the neck.",
+   "e": "Player casts <a href=\"/spells/t#tracking\" data-ajax=\"false\">Tracking</a> (ex)."
+  },
+  "amuletofshadows": {
+   "name": "Amulet of Shadows",
+   "t": "Talisman",
+   "r": "Self",
+   "use": "1/Game",
+   "i": "“By my amulet” + Shadow Step Incant",
+   "m": "Pendant or amulet measuring at least one square inch which must be worn around the neck.",
+   "e": "Player casts <a href=\"/spells/s#shadowstep\" data-ajax=\"false\">Shadow Step</a> (ex)."
+  },
+  "braceletofantimagic": {
+   "name": "Bracelet of Anti-Magic",
+   "t": "Talisman",
+   "r": "Self",
+   "use": "1/Game",
+   "i": "“I draw upon the power of my bracelet of anti-magic”",
+   "m": "Bracelet measuring at least 1” wide worn around the wrist. Must be made of leather or metal and may not be red, yellow, or white.",
+   "e": "Player casts <a href=\"/spells/p#protectionfrommagic\" data-ajax=\"false\">Protection From Magic</a> (m)."
+  },
+  "braceletofsolidity": {
+   "name": "Bracelet of Solidity",
+   "t": "Talisman",
+   "use": "Always on while worn",
+   "m": "Bracelet measuring at least 1” wide worn around the wrist. Must be made of leather or metal and may not be red, yellow, or white.",
+   "e": "Further Effects which make the player Insubstantial, including effects initiated by the player or beneficial effects, fail as per <a href=\"/spells/p#planargrounding\" data-ajax=\"false\">Planar Grounding</a>. Bearer must declare “Immune to insubstantial” when this effect is triggered."
+  },
+  "braceletofstoneskin": {
+   "name": "Bracelet of Stoneskin",
+   "t": "Talisman",
+   "r": "Self",
+   "use": "1/Game",
+   "i": "“I draw upon the power of my bracelet of stoneskin”",
+   "m": "Bracelet measuring at least 1\" wide worn around the wrist. Must be made of leather or metal and may not be red, yellow, or white.",
+   "e": "Player casts <a href=\"/spells/s#stoneskin\" data-ajax=\"false\">Stoneskin</a> (m)."
+  },
+  "wandofhealing": {
+   "name": "Wand of Healing",
+   "t": "Talisman",
+   "r": "Touch",
+   "use": "2/Game",
+   "i": "“My wand heals thee”",
+   "m": "Rigid wand measuring at least 6” long and at least 0.5” in diameter.",
+   "e": "Player casts <a href=\"/spells/g#greaterheal\" data-ajax=\"false\">Greater Heal</a> (m)."
+  },
+  "wandofmending": {
+   "name": "Wand of Mending",
+   "t": "Talisman",
+   "r": "Touch",
+   "use": "2/Game",
+   "i": "“My wand makes this item whole”",
+   "m": "Rigid wand measuring at least 6” long and at least 0.5” in diameter.",
+   "e": "Player casts <a href=\"/spells/g#greatermend\" data-ajax=\"false\">Greater Mend</a> (m)."
+  },
+  "wandofrelease": {
+   "name": "Wand of Release",
+   "t": "Talisman",
+   "r": "Touch",
+   "use": "2/Game",
+   "i": "“My wand releases thee”",
+   "m": "Rigid wand measuring at least 6” long and at least 0.5” in diameter.",
+   "e": "Player casts <a href=\"/spells/g#greaterrelease\" data-ajax=\"false\">Greater Release</a> (m)."
+  },
+  "andalsaslament": {
+   "name": "Andalsa's Lament",
+   "t": "Artifact",
+   "use": "Always on while worn",
+   "m": "A helmet worn upon the head which qualifies for the helm armor modifier. Must have a white Enchantment strip tied to it.",
+   "e": "Bearer is affected as per <a href=\"/spells/h#hardenarmor\" data-ajax=\"false\">Harden Armor</a>."
+  },
+  "ankhofran": {
+   "name": "Ankh of Ran",
+   "t": "Artifact",
+   "use": "Always on while worn",
+   "m": "A white ankh measuring at least twenty-five square inches prominently displayed on garb/equipment, or worn as an amulet.",
+   "e": "Bearer gains <a href=\"/spells/t#terror\" data-ajax=\"false\">Terror</a> Unlimited (ex). <a href=\"/spells/t#terror\" data-ajax=\"false\">Terror</a> may only be cast on players bearing <a href=\"/spells/u#undeadminion\" data-ajax=\"false\">Undead Minion</a>, <a href=\"/spells/v#vampirism\" data-ajax=\"false\">Vampirism</a>, or <a href=\"/spells/v#voidtouched\" data-ajax=\"false\">Void Touched</a> and will affect those players regardless of immunities."
+  },
+  "cloakofenigmas": {
+   "name": "Cloak of Enigmas",
+   "t": "Artifact",
+   "use": "Always on while worn",
+   "m": "A black cloak that covers from the shoulders to the back of the knees.",
+   "e": "Doubles the bearers normal use of <a href=\"/spells/s#shadowstep\" data-ajax=\"false\">Shadow Step</a>, <a href=\"/spells/t#teleport\" data-ajax=\"false\">Teleport</a>, and <a href=\"/spells/b#blink\" data-ajax=\"false\">Blink</a>.",
+   "l": "May only be used by Assassin or Scout."
+  },
+  "homestone": {
+   "name": "Homestone",
+   "t": "Artifact",
+   "use": "Always on while carried",
+   "i": "As per Greater Mend",
+   "m": "A highly polished stone sphere at least 1” in diameter.",
+   "e": "Bearer gains <a href=\"/spells/g#greatermend\" data-ajax=\"false\">Greater Mend</a> 1/Life Charge x3 (m)."
+  },
+  "michaelshammer": {
+   "name": "Michael's Hammer",
+   "t": "Artifact",
+   "use": "Always on while carried",
+   "m": "A Short weapon with a yellow cover or lightning decorations. Must have a red Enchantment strip tied to it. Must have at least 6” of Heavy Padding and be shaped like a hammer.",
+   "e": "This weapon is Armor Destroying and Shield Destroying."
+  },
+  "nuntiusstaff": {
+   "name": "Nuntius Staff",
+   "t": "Artifact",
+   "use": "Always on",
+   "m": "A double ended great weapon no longer than 6' or a Magic Staff.",
+   "e": "May be used by any Magic User at no cost to magic points. Grants an additional two magic points at the user's highest level. Magic points gained are not removed regardless of what happens to the staff.",
+   "l": "May only be used by Magic Users."
+  },
+  "phaseblade": {
+   "name": "Phase Blade",
+   "t": "Artifact",
+   "use": "Always on while carried",
+   "m": "A Short weapon with a gray cover or force themed decorations. Must have a red and a yellow Enchantment strip tied to it.",
+   "e": "This weapon is Phasing."
+  },
+  "shieldofthechosen": {
+   "name": "Shield of the Chosen",
+   "t": "Artifact",
+   "use": "Always on",
+   "m": "A medium shield with a black cover featuring a white device. Must have a white Enchantment strip tied to it.",
+   "e": "Shield is completely indestructible, including against other Magical Items. Engulfing effects striking the shield are nullified and ignored while it is wielded."
+  },
+  "swordofflame": {
+   "name": "Sword of Flame",
+   "t": "Artifact",
+   "use": "Always on while carried",
+   "m": "A Short weapon with an orange cover or flame decorations. Must have a red and a white Enchantment strip tied to it.",
+   "e": "The bearer and this weapon are Immune to Flame. This weapon is Armor Breaking and Shield Crushing."
+  }
+ }
+}

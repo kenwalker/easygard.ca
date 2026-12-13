@@ -1,0 +1,48 @@
+<% @loaded = 'false' %>
+<div data-role="page" class="jqm-demos jqm-home" id="magic-items">
+
+<%= erb :'sections/updated' %>
+<%= erb :'sections/header' %>
+<%= erb :'sections/nav-panel' %>
+<%= erb :'sections/search-panel', locals: {loaded: @loaded} %>
+<% @loaded = 'true' %>
+
+         <div role="main" class="ui-content">
+            <h3 class="ui-bar ui-bar-a ui-corner-all">Magic Items</h3>
+            <ul data-role="listview" data-inset="true" data-icon="carat-r">
+               <li><a href="/monsters/book#magicitems" data-ajax="false">Dor Un Avathar: Magic Items</a></li>
+            </ul>
+            <% prevGroup = nil %>
+            <% @magic.entries.each do |e| %>
+               <% if e['group'] && e['group'] != prevGroup %>
+                  <% prevGroup = e['group'] %>
+                  <h3 class="ui-bar ui-bar-a ui-corner-all" id="<%= e['group'].downcase.gsub(/[^a-z0-9]/, '') %>"><%= e['group'] %></h3>
+               <% end %>
+               <% item = @magic.items[e['key']] %>
+               <% if e['intro'] %>
+               <div class="ui-body ui-body-a ui-corner-all" id="<%= e['key'] %>"><p><%= e['text'] %></p></div>
+               <% elsif item %>
+               <div class="ui-body ui-body-a ui-corner-all" id="<%= e['key'] %>">
+                  <p><b><%= item['name'] %></b> &middot; <%= item['t'] %></p>
+                  <p>
+                     <% if item['use'] %><b>Use:</b> <%= item['use'] %><br><% end %>
+                     <% if item['r'] %><b>Range:</b> <%= item['r'] %><br><% end %>
+                     <% if item['i'] %><b>Incant:</b> <%= item['i'] %><br><% end %>
+                     <% if item['m'] %><b>Materials:</b> <%= item['m'] %><br><% end %>
+                     <% if item['e'] %><b>Effect:</b> <%= item['e'] %><br><% end %>
+                     <% if item['l'] %><b>Limitations:</b> <%= item['l'] %><br><% end %>
+                     <% if item['n'] %><b>Notes:</b> <%= item['n'] %><br><% end %>
+                  </p>
+               </div>
+               <% else %>
+               <div data-role="collapsible" data-inset="true" id="<%= e['key'] %>">
+                  <h4><%= e['title'] %></h4>
+                  <p><%= e['text'] %></p>
+               </div>
+               <% end %>
+            <% end %>
+            <p>From the Amtgard Rules of Play <%= @magic.printing %>.</p>
+         </div>
+         <!-- /content -->
+
+</div><!-- /page -->

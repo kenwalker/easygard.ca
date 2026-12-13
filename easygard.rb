@@ -4,10 +4,12 @@ require 'json'
 require_relative 'spells'
 require_relative 'battlegames'
 require_relative 'monsters'
+require_relative 'magicitems'
 
 spells = Spells.new()
 battlegames = Battlegames.new()
 monsters = Monsters.new()
+magicItems = MagicItems.new()
 
 helpers do
 	def cache_version
@@ -182,6 +184,11 @@ end
 get '/enchantments/red' do
 	@allSpells = spells.allSpells()
 	erb :"enchantments-red"
+end
+
+get '/magicitems/' do
+	@magic = magicItems
+	erb :"magic-items"
 end
 
 get '/monsters/' do
