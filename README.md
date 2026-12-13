@@ -33,6 +33,11 @@ Then open http://127.0.0.1:4568/ . Port 4567 is taken by Docker Desktop on
 this Mac, hence 4568. Deploying is unchanged: `git push heroku-20 master`
 (see `stuff.txt`).
 
-The monster book (`/monsters/`) comes from `monsters.json`, generated in the
-mORK repo: `python3 ruleset/scripts/export_easygard_monsters.py
-ruleset/<ROP> ruleset/dua/<version> <this checkout>/monsters.json`.
+The monster book (`/monsters/`) comes from `monsters.json`, and the
+rulebook's Magic Items chapter (`/magicitems/`) from `magic-items.json`, both
+generated in the mORK repo: `python3 ruleset/scripts/export_easygard_monsters.py
+ruleset/<ROP> ruleset/dua/<version> <this checkout>/monsters.json`. The same
+run rewrites the per-monster block between `// monsters:begin` and
+`// monsters:end` in `public/service-worker.js`, so every card is precached
+for offline use; bump `CACHE_VERSION` there after any data change so
+clients refresh.
