@@ -9,7 +9,7 @@
 <% @loaded = 'true' %>
 
 	<div role="main" class="ui-content">
-            <div class="jqm-block-content">
+            <div class="jqm-block-content" style="min-height:auto">
                 <h3>Monster Templates</h3>
                 <% t['rules'].each do |p| %><p><%= p %></p><% end %>
             </div>
@@ -30,7 +30,7 @@
             </div>
             <% end %>
             <% if t['footnotes'] && t['footnotes'].length > 0 %>
-            <div class="jqm-block-content">
+            <div class="jqm-block-content" style="min-height:auto">
                 <% t['footnotes'].each_with_index do |f, i| %><p><sup><%= i + 1 %></sup> <%= f %></p><% end %>
             </div>
             <% end %>

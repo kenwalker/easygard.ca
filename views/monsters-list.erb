@@ -10,7 +10,7 @@
 	<div role="main" class="ui-content">
             <% tiers = @tier ? @book.tiers.select { |t| t['tier'] == @tier } : @book.tiers %>
             <% if @tier && @book.book['tierIntros'][@tier.to_s] %>
-            <div class="jqm-block-content">
+            <div class="jqm-block-content" style="min-height:auto">
                 <h3><%= @book.tierName(@tier) %></h3>
                 <p><%= @book.book['tierIntros'][@tier.to_s] %></p>
             </div>
